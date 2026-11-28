@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-28T16:32:04.776Z",
+ "atualizadoEm": "2026-11-28T21:00:05.299Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4123,6 +4123,7 @@
    "adversario": "Fluminense",
    "inicio": "2026-12-05T10:00:00-03:00",
    "semHora": false,
+   "observacao": "Jogo de ida: Fluminense 1 x 2 Flamengo",
    "fonteInfo": "FERJ",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
