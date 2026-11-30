@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29T21:24:22.995Z",
+ "atualizadoEm": "2026-11-30T01:59:35.994Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4008,7 +4008,7 @@
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
-   "id": "site-futebol-masculino-2026-11-29-coritiba",
+   "id": "cbf-832258",
    "modalidade": "futebol-masculino",
    "adversario": "Coritiba",
    "competicao": "Brasileirão Série A",
@@ -4026,8 +4026,10 @@
    },
    "status": "encerrado",
    "fonte": "automatica+manual",
-   "fonteInfo": "Site do Flamengo",
-   "pagina": "futebol",
+   "fonteInfo": "CBF",
+   "campeonatoCbf": "campeonato-brasileiro/serie-a",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-flamengo/832258",
+   "tabela": "Brasileirão Série A",
    "escudoAdv": "escudos/futebol-coritiba-2c60dd.png"
   },
   {

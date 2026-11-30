@@ -1,19 +1,6 @@
 {
- "atualizadoEm": "2026-11-29T21:24:24.792Z",
+ "atualizadoEm": "2026-11-30T01:59:37.358Z",
  "porDia": [
-  {
-   "dia": "2026-11-22",
-   "medicoes": 32,
-   "clsGood": 3,
-   "clsNeedsImprovement": 1,
-   "clsPoor": 12,
-   "inpGood": 6,
-   "inpNeedsImprovement": 0,
-   "inpPoor": 0,
-   "lcpGood": 22,
-   "lcpNeedsImprovement": 4,
-   "lcpPoor": 1
-  },
   {
    "dia": "2026-11-23",
    "medicoes": 34,
@@ -94,16 +81,29 @@
   },
   {
    "dia": "2026-11-29",
-   "medicoes": 3,
+   "medicoes": 5,
    "clsGood": 2,
    "clsNeedsImprovement": 0,
    "clsPoor": 0,
    "inpGood": 2,
    "inpNeedsImprovement": 0,
    "inpPoor": 0,
-   "lcpGood": 1,
+   "lcpGood": 2,
    "lcpNeedsImprovement": 1,
    "lcpPoor": 1
+  },
+  {
+   "dia": "2026-11-30",
+   "medicoes": 2,
+   "clsGood": 0,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 0,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 2,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
   }
  ]
 }

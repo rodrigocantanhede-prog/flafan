@@ -792,6 +792,31 @@
   "tabela": "Brasileirão Série A"
  },
  {
+  "id": "cbf-832258",
+  "modalidade": "futebol-masculino",
+  "adversario": "Coritiba",
+  "competicao": "Brasileirão Série A",
+  "inicio": "2026-11-29T16:00:00-03:00",
+  "semHora": false,
+  "local": "Couto Pereira - Curitiba - PR",
+  "mandante": false,
+  "transmissao": [
+   "Globo",
+   "Premiere"
+  ],
+  "placar": {
+   "flamengo": 2,
+   "adversario": 2
+  },
+  "status": "encerrado",
+  "fonte": "automatica",
+  "fonteInfo": "CBF",
+  "campeonatoCbf": "campeonato-brasileiro/serie-a",
+  "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F61590%2Fescudo.jpg&w=128&q=70",
+  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-flamengo/832258",
+  "tabela": "Brasileirão Série A"
+ },
+ {
   "id": "cbf-834013",
   "modalidade": "futebol-masculino",
   "adversario": "Vitória",
