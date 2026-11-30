@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-11-30T19:48:05.314Z",
+ "atualizadoEm": "2026-11-30T21:18:07.995Z",
  "exemplo": false,
  "avisos": [
-  "CBF (tabela Brasileiro Feminino): The operation was aborted due to timeout — mantive a publicada antes.",
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
+  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3591,7 +3591,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
   },
   {
    "id": "cbf-835473",
@@ -4044,8 +4044,11 @@
    "transmissao": [
     "FluTV (YouTube)"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6589",
