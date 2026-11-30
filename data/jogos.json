@@ -1,10 +1,9 @@
 {
- "atualizadoEm": "2026-11-30T21:18:07.995Z",
+ "atualizadoEm": "2026-11-30T21:20:32.039Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3591,7 +3590,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
   },
   {
    "id": "cbf-835473",
@@ -4052,7 +4051,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6589",
-   "observacao": "Jogo de ida: Flamengo 2 x 2 Fluminense",
+   "observacao": "Fluminense campeão (4 x 2 no agregado); Flamengo vice-campeão",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
