@@ -800,10 +800,7 @@
   "semHora": false,
   "local": "Couto Pereira - Curitiba - PR",
   "mandante": false,
-  "transmissao": [
-   "Globo",
-   "Premiere"
-  ],
+  "transmissao": [],
   "placar": {
    "flamengo": 2,
    "adversario": 2
