@@ -1,25 +1,20 @@
 {
- "atualizadoEm": "2026-11-30T21:20:35.940Z",
- "de": "2026-11-23",
- "ate": "2026-11-30",
+ "atualizadoEm": "2026-12-01T02:23:28.927Z",
+ "de": "2026-11-24",
+ "ate": "2026-12-01",
  "origem": [
   {
    "nome": "(direto, app instalado ou WhatsApp)",
-   "paginas": 92,
-   "visitas": 92
+   "paginas": 63,
+   "visitas": 63
   },
   {
    "nome": "rubronegroplus.com",
-   "paginas": 25,
+   "paginas": 8,
    "visitas": 0
   },
   {
    "nome": "dataindex.pro",
-   "paginas": 1,
-   "visitas": 1
-  },
-  {
-   "nome": "l.instagram.com",
    "paginas": 1,
    "visitas": 1
   }
@@ -27,50 +22,40 @@
  "aparelho": [
   {
    "nome": "mobile",
-   "paginas": 65,
-   "visitas": 48
+   "paginas": 39,
+   "visitas": 32
   },
   {
    "nome": "desktop",
-   "paginas": 54,
-   "visitas": 46
+   "paginas": 33,
+   "visitas": 32
   }
  ],
  "pais": [
   {
    "nome": "BR",
-   "paginas": 71,
-   "visitas": 47
+   "paginas": 39,
+   "visitas": 32
   },
   {
    "nome": "US",
-   "paginas": 32,
-   "visitas": 31
+   "paginas": 21,
+   "visitas": 20
   },
   {
    "nome": "CA",
-   "paginas": 4,
-   "visitas": 4
+   "paginas": 3,
+   "visitas": 3
   },
   {
    "nome": "DE",
-   "paginas": 3,
-   "visitas": 3
+   "paginas": 2,
+   "visitas": 2
   },
   {
    "nome": "NL",
    "paginas": 2,
    "visitas": 2
-  },
-  {
-   "nome": "SG",
-   "paginas": 1,
-   "visitas": 1
-  },
-  {
-   "nome": "AT",
-   "paginas": 1,
-   "visitas": 1
   },
   {
    "nome": "NO",
@@ -101,8 +86,8 @@
  "pagina": [
   {
    "nome": "/",
-   "paginas": 119,
-   "visitas": 94
+   "paginas": 72,
+   "visitas": 64
   }
  ]
 }
