@@ -17,6 +17,23 @@
   "pagina": "futebol"
  },
  {
+  "id": "site-futebol-feminino-2026-11-30-fluminense",
+  "modalidade": "futebol-feminino",
+  "adversario": "Fluminense",
+  "competicao": "Campeonato Carioca Feminino",
+  "inicio": "2026-11-30T15:00:00-03:00",
+  "semHora": false,
+  "local": "Estádio Marcelo Vieira",
+  "mandante": false,
+  "transmissao": [],
+  "placar": null,
+  "status": "agendado",
+  "fonte": "automatica",
+  "fonteInfo": "Site do Flamengo",
+  "escudoAdvUrl": "https://storage.googleapis.com/crf-strapi-media-prd/Fluminense_FC_escudo_3d85ea84e5/Fluminense_FC_escudo_3d85ea84e5.png",
+  "pagina": "futebol-feminino"
+ },
+ {
   "id": "site-volei-feminino-2026-12-03-pinheiros",
   "modalidade": "volei-feminino",
   "adversario": "Pinheiros",
@@ -84,23 +101,6 @@
   "fonteInfo": "Site do Flamengo",
   "escudoAdvUrl": "https://storage.googleapis.com/crf-strapi-media-prd/abel_moda_volei_8aed27edf5/abel_moda_volei_8aed27edf5.webp",
   "pagina": "volei"
- },
- {
-  "id": "site-futebol-feminino-2026-11-30-fluminense",
-  "modalidade": "futebol-feminino",
-  "adversario": "Fluminense",
-  "competicao": "Campeonato Carioca Feminino",
-  "inicio": "2026-11-30T15:00:00-03:00",
-  "semHora": false,
-  "local": "Estádio Marcelo Vieira",
-  "mandante": false,
-  "transmissao": [],
-  "placar": null,
-  "status": "agendado",
-  "fonte": "automatica",
-  "fonteInfo": "Site do Flamengo",
-  "escudoAdvUrl": "https://storage.googleapis.com/crf-strapi-media-prd/Fluminense_FC_escudo_3d85ea84e5/Fluminense_FC_escudo_3d85ea84e5.png",
-  "pagina": "futebol-feminino"
  },
  {
   "id": "site-futebol-masculino-2026-11-29-coritiba",
