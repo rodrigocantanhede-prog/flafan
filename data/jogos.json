@@ -1,10 +1,9 @@
 {
- "atualizadoEm": "2026-12-01T02:23:24.527Z",
+ "atualizadoEm": "2026-12-01T09:36:26.594Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3591,7 +3590,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
   },
   {
    "id": "cbf-835473",
@@ -4118,21 +4117,22 @@
    "escudoAdv": "escudos/volei-pinheiros-c2b37b.svg"
   },
   {
-   "id": "m-715ddb08f5",
+   "id": "ferj-6577",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-15 – final (volta)",
+   "inicio": "2026-12-05T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
    "transmissao": [],
    "placar": null,
    "status": "agendado",
-   "mandante": true,
-   "local": "José Bastos Padilha",
-   "competicao": "Copa Rio Sub-15 – final (volta)",
-   "fonte": "manual",
-   "modalidade": "base",
-   "categoria": "Sub-15",
-   "adversario": "Fluminense",
-   "inicio": "2026-12-05T10:00:00-03:00",
-   "semHora": false,
-   "observacao": "Jogo de ida: Fluminense 1 x 2 Flamengo",
+   "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6577",
+   "categoria": "Sub-15",
+   "observacao": "Jogo de ida: Fluminense 1 x 2 Flamengo",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
@@ -4170,6 +4170,24 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "escudoAdv": "escudos/volei-minas-21559f.svg"
+  },
+  {
+   "id": "ferj-6527",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-12-10T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6527",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "lnb-27211",
