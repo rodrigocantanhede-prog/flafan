@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T21:20:25.649Z",
+ "atualizadoEm": "2026-12-02T09:36:41.371Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 01/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 02/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 01/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 02/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 01/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 02/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 01/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 02/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 01/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 02/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -2028,7 +2028,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 01/12/2026 (site da CBV)",
+   "atualizado": "em 02/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,
@@ -2087,10 +2087,10 @@
     {
      "pos": 6,
      "time": "Brusque Vôlei",
-     "j": 6,
+     "j": 7,
      "v": 3,
      "e": null,
-     "d": 3,
+     "d": 4,
      "sg": null,
      "pts": 11,
      "escudo": "escudos/volei-brusque-volei-ceea88.png"
@@ -2142,12 +2142,12 @@
     {
      "pos": 11,
      "time": "Sancor Seguros Vôlei",
-     "j": 6,
-     "v": 0,
+     "j": 7,
+     "v": 1,
      "e": null,
      "d": 6,
      "sg": null,
-     "pts": 1,
+     "pts": 4,
      "escudo": "escudos/volei-sancor-seguros-volei-a16700.png"
     },
     {
