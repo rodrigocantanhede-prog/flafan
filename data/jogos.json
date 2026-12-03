@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T02:50:11.253Z",
+ "atualizadoEm": "2026-12-03T09:37:03.371Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4078,7 +4078,7 @@
    "fonteInfo": "CBDA"
   },
   {
-   "id": "site-futebol-masculino-2026-12-02-chapecoense",
+   "id": "cbf-832261",
    "modalidade": "futebol-masculino",
    "adversario": "Chapecoense",
    "competicao": "Brasileirão Série A",
@@ -4095,8 +4095,10 @@
    },
    "status": "encerrado",
    "fonte": "automatica+manual",
-   "fonteInfo": "Site do Flamengo",
-   "pagina": "futebol",
+   "fonteInfo": "CBF",
+   "campeonatoCbf": "campeonato-brasileiro/serie-a",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-chapecoense/832261",
+   "tabela": "Brasileirão Série A",
    "observacao": "Flamengo campeão brasileiro de 2026; taça entregue após o jogo",
    "escudoAdv": "escudos/futebol-chapecoense-2cccc2.png"
   },
