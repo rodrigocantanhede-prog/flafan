@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T02:47:27.079Z",
+ "atualizadoEm": "2026-12-03T02:50:11.253Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4089,12 +4089,15 @@
    "transmissao": [
     "Premiere"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 0,
+    "adversario": 0
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "Site do Flamengo",
    "pagina": "futebol",
-   "observacao": "Última rodada do Brasileirão; entrega da taça de campeão ao Flamengo",
+   "observacao": "Flamengo campeão brasileiro de 2026; taça entregue após o jogo",
    "escudoAdv": "escudos/futebol-chapecoense-2cccc2.png"
   },
   {
