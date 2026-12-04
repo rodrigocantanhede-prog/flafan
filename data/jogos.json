@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T10:18:53.250Z",
+ "atualizadoEm": "2026-12-04T16:03:28.705Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -3175,7 +3175,8 @@
    "campeonatoCbf": "campeonato-brasileiro/serie-a",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-gremio/832221",
    "tabela": "Brasileirão Série A",
-   "escudoAdv": "escudos/futebol-gremio-ba2f40.webp"
+   "escudoAdv": "escudos/futebol-gremio-ba2f40.webp",
+   "cartao": "j/cbf-832221/"
   },
   {
    "id": "lnb-27151",
@@ -3199,7 +3200,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "cartao": "j/lnb-27151/"
   },
   {
    "id": "ferj-6459",
@@ -3220,7 +3222,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6459",
    "categoria": "Sub-16",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6459/"
   },
   {
    "id": "cbv-2585015",
@@ -3243,7 +3246,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png"
+   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png",
+   "cartao": "j/cbv-2585015/"
   },
   {
    "id": "ferj-6215",
@@ -3264,7 +3268,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6215",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png"
+   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png",
+   "cartao": "j/ferj-6215/"
   },
   {
    "id": "ferj-6472",
@@ -3285,7 +3290,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6472",
    "categoria": "Sub-20",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6472/"
   },
   {
    "id": "ferj-6189",
@@ -3306,7 +3312,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6189",
    "categoria": "Sub-17",
-   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png"
+   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png",
+   "cartao": "j/ferj-6189/"
   },
   {
    "id": "lnb-27159",
@@ -3329,7 +3336,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png"
+   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png",
+   "cartao": "j/lnb-27159/"
   },
   {
    "id": "cbf-835451",
@@ -3351,7 +3359,8 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/flamengo-x-bahia/835451",
    "observacao": "Classificado para a final inédita da Copa do Brasil Feminina",
-   "escudoAdv": "escudos/futebol-bahia-9eba69.png"
+   "escudoAdv": "escudos/futebol-bahia-9eba69.png",
+   "cartao": "j/cbf-835451/"
   },
   {
    "id": "lnb-27164",
@@ -3374,7 +3383,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png"
+   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png",
+   "cartao": "j/lnb-27164/"
   },
   {
    "id": "ferj-6229",
@@ -3395,7 +3405,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6229",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6229/"
   },
   {
    "id": "ferj-6195",
@@ -3416,7 +3427,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6195",
    "categoria": "Sub-17",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6195/"
   },
   {
    "id": "cbf-835472",
@@ -3439,7 +3451,8 @@
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/flamengo-x-internacional/835472",
-   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
+   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp",
+   "cartao": "j/cbf-835472/"
   },
   {
    "id": "cbv-2609566",
@@ -3463,7 +3476,8 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "ingresso": "https://www.guicheweb.com.br/sesc-rj-flamengo-x-fluminense_56611",
-   "escudoAdv": "escudos/volei-fluminense-9265d1.png"
+   "escudoAdv": "escudos/volei-fluminense-9265d1.png",
+   "cartao": "j/cbv-2609566/"
   },
   {
    "id": "ferj-6526",
@@ -3484,7 +3498,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6526",
    "categoria": "Sub-16",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6526/"
   },
   {
    "id": "m-9067298e6b",
@@ -3505,7 +3520,8 @@
    "inicio": "2026-11-13T22:40:00-03:00",
    "semHora": false,
    "fonteInfo": "Site do Flamengo; LNB; FIBA",
-   "escudoAdv": "escudos/basquete-paisas.png"
+   "escudoAdv": "escudos/basquete-paisas.png",
+   "cartao": "j/m-9067298e6b/"
   },
   {
    "id": "ferj-6474",
@@ -3526,7 +3542,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6474",
    "categoria": "Sub-20",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6474/"
   },
   {
    "id": "ferj-6201",
@@ -3547,7 +3564,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6201",
    "categoria": "Sub-17",
-   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png",
+   "cartao": "j/ferj-6201/"
   },
   {
    "id": "ferj-6235",
@@ -3568,7 +3586,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6235",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png",
+   "cartao": "j/ferj-6235/"
   },
   {
    "id": "m-70f8b20602",
@@ -3590,7 +3609,8 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "cartao": "j/m-70f8b20602/"
   },
   {
    "id": "cbf-835473",
@@ -3614,7 +3634,8 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/internacional-x-flamengo/835473",
    "observacao": "Internacional campeã (4 x 1 no agregado)",
-   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
+   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp",
+   "cartao": "j/cbf-835473/"
   },
   {
    "id": "m-a81a57701d",
@@ -3636,7 +3657,8 @@
    "semHora": false,
    "observacao": "Classificado para o Final Four (5 e 6/12)",
    "fonteInfo": "Netfla; Basquet Plus; LNB",
-   "escudoAdv": "escudos/basquete-boca-juniors.png"
+   "escudoAdv": "escudos/basquete-boca-juniors.png",
+   "cartao": "j/m-a81a57701d/"
   },
   {
    "id": "e-99864950cc",
@@ -3691,7 +3713,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-sesi-volei-bauru-c39437.webp"
+   "escudoAdv": "escudos/volei-sesi-volei-bauru-c39437.webp",
+   "cartao": "j/cbv-2585026/"
   },
   {
    "id": "ferj-6539",
@@ -3712,7 +3735,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6539",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6539/"
   },
   {
    "id": "ferj-6543",
@@ -3733,7 +3757,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6543",
    "categoria": "Sub-17",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6543/"
   },
   {
    "id": "ferj-6448",
@@ -3753,7 +3778,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6448",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6448/"
   },
   {
    "id": "cbf-832231",
@@ -3778,7 +3804,8 @@
    "campeonatoCbf": "campeonato-brasileiro/serie-a",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-athletico-paranaense/832231",
    "tabela": "Brasileirão Série A",
-   "escudoAdv": "escudos/futebol-athletico-pr-59ce02.webp"
+   "escudoAdv": "escudos/futebol-athletico-pr-59ce02.webp",
+   "cartao": "j/cbf-832231/"
   },
   {
    "id": "lnb-27181",
@@ -3800,7 +3827,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-unifacisa-a5807a.png"
+   "escudoAdv": "escudos/basquete-unifacisa-a5807a.png",
+   "cartao": "j/lnb-27181/"
   },
   {
    "id": "ferj-6463",
@@ -3822,7 +3850,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6463",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6463/"
   },
   {
    "id": "ferj-6541",
@@ -3844,7 +3873,8 @@
    "link": "https://www.fferj.com.br/partidas/6541",
    "categoria": "Sub-15",
    "observacao": "Classificado para a final (3 x 0 no agregado)",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6541/"
   },
   {
    "id": "cbf-832244",
@@ -3870,7 +3900,8 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/palmeiras-x-flamengo/832244",
    "tabela": "Brasileirão Série A",
    "observacao": "Flamengo campeão brasileiro de 2026",
-   "escudoAdv": "escudos/futebol-palmeiras-26c301.png"
+   "escudoAdv": "escudos/futebol-palmeiras-26c301.png",
+   "cartao": "j/cbf-832244/"
   },
   {
    "id": "lnb-27189",
@@ -3893,7 +3924,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-basquete-cearense-8b0fd2.png"
+   "escudoAdv": "escudos/basquete-basquete-cearense-8b0fd2.png",
+   "cartao": "j/lnb-27189/"
   },
   {
    "id": "cbv-2585035",
@@ -3917,7 +3949,8 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "ingresso": "https://www.guicheweb.com.br/sesc-rj-flamengo-x-osasco_56786",
-   "escudoAdv": "escudos/volei-osasco-83684f.png"
+   "escudoAdv": "escudos/volei-osasco-83684f.png",
+   "cartao": "j/cbv-2585035/"
   },
   {
    "id": "ferj-6545",
@@ -3939,7 +3972,8 @@
    "link": "https://www.fferj.com.br/partidas/6545",
    "categoria": "Sub-17",
    "observacao": "Eliminado na semifinal (3 x 9 no agregado)",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6545/"
   },
   {
    "id": "ferj-6521",
@@ -3961,7 +3995,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6521",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6521/"
   },
   {
    "id": "ferj-6588",
@@ -3983,7 +4018,8 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6588",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6588/"
   },
   {
    "id": "ferj-6576",
@@ -4004,7 +4040,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6576",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6576/"
   },
   {
    "id": "cbf-832258",
@@ -4029,7 +4066,8 @@
    "campeonatoCbf": "campeonato-brasileiro/serie-a",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-flamengo/832258",
    "tabela": "Brasileirão Série A",
-   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png"
+   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png",
+   "cartao": "j/cbf-832258/"
   },
   {
    "id": "ferj-6589",
@@ -4052,7 +4090,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6589",
    "observacao": "Fluminense campeão (4 x 2 no agregado); Flamengo vice-campeão",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6589/"
   },
   {
    "id": "e-f3a32d5abf",
@@ -4100,7 +4139,8 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-chapecoense/832261",
    "tabela": "Brasileirão Série A",
    "observacao": "Flamengo campeão brasileiro de 2026; taça entregue após o jogo",
-   "escudoAdv": "escudos/futebol-chapecoense-2cccc2.png"
+   "escudoAdv": "escudos/futebol-chapecoense-2cccc2.png",
+   "cartao": "j/cbf-832261/"
   },
   {
    "id": "cbv-2585037",
@@ -4124,7 +4164,8 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "ingresso": "https://www.guicheweb.com.br/sesc-rj-flamengo-x-pinheiros_57107",
-   "escudoAdv": "escudos/volei-pinheiros-c2b37b.svg"
+   "escudoAdv": "escudos/volei-pinheiros-c2b37b.svg",
+   "cartao": "j/cbv-2585037/"
   },
   {
    "id": "ferj-6577",
@@ -4143,7 +4184,8 @@
    "link": "https://www.fferj.com.br/partidas/6577",
    "categoria": "Sub-15",
    "observacao": "Jogo de ida: Fluminense 1 x 2 Flamengo",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6577/"
   },
   {
    "id": "m-466b5f111b",
@@ -4159,7 +4201,8 @@
    "inicio": "2026-12-05T19:10:00-03:00",
    "semHora": false,
    "observacao": "Se vencer, decide o título no domingo (6/12), às 19h10",
-   "fonteInfo": "Site do Flamengo (programação do Final Four); FIBA; LNB"
+   "fonteInfo": "Site do Flamengo (programação do Final Four); FIBA; LNB",
+   "cartao": "j/m-466b5f111b/"
   },
   {
    "id": "cbv-2585048",
@@ -4171,7 +4214,7 @@
    "local": "Arena Minas, Belo Horizonte",
    "mandante": false,
    "transmissao": [
-    "SporTV 2"
+    "SporTV"
    ],
    "placar": null,
    "status": "agendado",
@@ -4179,7 +4222,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-minas-21559f.svg"
+   "escudoAdv": "escudos/volei-minas-21559f.svg",
+   "cartao": "j/cbv-2585048/"
   },
   {
    "id": "ferj-6527",
@@ -4197,7 +4241,8 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6527",
    "categoria": "Sub-16",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/ferj-6527/"
   },
   {
    "id": "lnb-27211",
@@ -4214,7 +4259,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-mogi-basquete-daf842.png"
+   "escudoAdv": "escudos/basquete-mogi-basquete-daf842.png",
+   "cartao": "j/lnb-27211/"
   },
   {
    "id": "lnb-27214",
@@ -4231,7 +4277,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-sao-jose-basketball-89ff28.png"
+   "escudoAdv": "escudos/basquete-sao-jose-basketball-89ff28.png",
+   "cartao": "j/lnb-27214/"
   },
   {
    "id": "cbv-2585050",
@@ -4251,7 +4298,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-dentil-praia-clube-7bfdf3.png"
+   "escudoAdv": "escudos/volei-dentil-praia-clube-7bfdf3.png",
+   "cartao": "j/cbv-2585050/"
   },
   {
    "id": "lnb-27220",
@@ -4268,7 +4316,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-corinthians-c187b9.png"
+   "escudoAdv": "escudos/basquete-corinthians-c187b9.png",
+   "cartao": "j/lnb-27220/"
   },
   {
    "id": "lnb-27226",
@@ -4285,7 +4334,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-paulistano-d2670e.png"
+   "escudoAdv": "escudos/basquete-paulistano-d2670e.png",
+   "cartao": "j/lnb-27226/"
   },
   {
    "id": "cbv-2585059",
@@ -4305,7 +4355,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-brusque-181b0a.webp"
+   "escudoAdv": "escudos/volei-brusque-181b0a.webp",
+   "cartao": "j/cbv-2585059/"
   },
   {
    "id": "lnb-27236",
@@ -4322,7 +4373,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-basket-osasco-449453.png"
+   "escudoAdv": "escudos/basquete-basket-osasco-449453.png",
+   "cartao": "j/lnb-27236/"
   },
   {
    "id": "lnb-27243",
@@ -4339,7 +4391,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-pinheiros-bfe7cc.png"
+   "escudoAdv": "escudos/basquete-pinheiros-bfe7cc.png",
+   "cartao": "j/lnb-27243/"
   },
   {
    "id": "lnb-27252",
@@ -4356,7 +4409,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-minas-438d6e.png"
+   "escudoAdv": "escudos/basquete-minas-438d6e.png",
+   "cartao": "j/lnb-27252/"
   },
   {
    "id": "lnb-27257",
@@ -4373,7 +4427,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
+   "escudoAdv": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png",
+   "cartao": "j/lnb-27257/"
   },
   {
    "id": "cbv-2601558",
@@ -4393,7 +4448,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-paulistano-barueri-eccc6c.png"
+   "escudoAdv": "escudos/volei-paulistano-barueri-eccc6c.png",
+   "cartao": "j/cbv-2601558/"
   },
   {
    "id": "lnb-27328",
@@ -4410,7 +4466,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-botafogo-a485c5.png"
+   "escudoAdv": "escudos/basquete-botafogo-a485c5.png",
+   "cartao": "j/lnb-27328/"
   },
   {
    "id": "cbv-2601563",
@@ -4430,7 +4487,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-brasilia-volei-brb-923451.png"
+   "escudoAdv": "escudos/volei-brasilia-volei-brb-923451.png",
+   "cartao": "j/cbv-2601563/"
   },
   {
    "id": "lnb-27336",
@@ -4447,7 +4505,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-caxias-do-sul-basquete-fa3743.png"
+   "escudoAdv": "escudos/basquete-caxias-do-sul-basquete-fa3743.png",
+   "cartao": "j/lnb-27336/"
   },
   {
    "id": "cbv-2601597",
@@ -4467,7 +4526,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-osasco-83684f.png"
+   "escudoAdv": "escudos/volei-osasco-83684f.png",
+   "cartao": "j/cbv-2601597/"
   },
   {
    "id": "lnb-27344",
@@ -4484,7 +4544,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-ceisc-uniao-corinthians-bce2f9.png"
+   "escudoAdv": "escudos/basquete-ceisc-uniao-corinthians-bce2f9.png",
+   "cartao": "j/lnb-27344/"
   },
   {
    "id": "cbv-2601572",
@@ -4504,7 +4565,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-batavo-mackenzie-ad5725.png"
+   "escudoAdv": "escudos/volei-batavo-mackenzie-ad5725.png",
+   "cartao": "j/cbv-2601572/"
   },
   {
    "id": "cbv-2601575",
@@ -4524,7 +4586,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png"
+   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png",
+   "cartao": "j/cbv-2601575/"
   },
   {
    "id": "lnb-27356",
@@ -4541,7 +4604,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png"
+   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png",
+   "cartao": "j/lnb-27356/"
   },
   {
    "id": "lnb-27362",
@@ -4558,7 +4622,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "cartao": "j/lnb-27362/"
   },
   {
    "id": "lnb-27383",
@@ -4575,7 +4640,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-bauru-basket-91d95a.png"
+   "escudoAdv": "escudos/basquete-bauru-basket-91d95a.png",
+   "cartao": "j/lnb-27383/"
   },
   {
    "id": "cbv-2609577",
@@ -4595,7 +4661,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-fluminense-e61ebe.png"
+   "escudoAdv": "escudos/volei-fluminense-e61ebe.png",
+   "cartao": "j/cbv-2609577/"
   },
   {
    "id": "lnb-27402",
@@ -4612,7 +4679,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png"
+   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png",
+   "cartao": "j/lnb-27402/"
   },
   {
    "id": "cbv-2601587",
@@ -4632,7 +4700,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-sesi-volei-bauru-bafe0f.png"
+   "escudoAdv": "escudos/volei-sesi-volei-bauru-bafe0f.png",
+   "cartao": "j/cbv-2601587/"
   },
   {
    "id": "lnb-27420",
