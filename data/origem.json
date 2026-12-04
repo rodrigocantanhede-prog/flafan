@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T16:06:08.930Z",
+ "atualizadoEm": "2026-12-04T17:14:01.795Z",
  "de": "2026-11-27",
  "ate": "2026-12-04",
  "origem": [
@@ -10,7 +10,7 @@
   },
   {
    "nome": "rubronegroplus.com",
-   "paginas": 1,
+   "paginas": 5,
    "visitas": 0
   },
   {
@@ -22,24 +22,24 @@
  "aparelho": [
   {
    "nome": "mobile",
-   "paginas": 33,
+   "paginas": 36,
    "visitas": 32
   },
   {
    "nome": "desktop",
-   "paginas": 19,
+   "paginas": 20,
    "visitas": 19
   }
  ],
  "pais": [
   {
    "nome": "US",
-   "paginas": 26,
+   "paginas": 27,
    "visitas": 25
   },
   {
    "nome": "BR",
-   "paginas": 20,
+   "paginas": 23,
    "visitas": 20
   },
   {
@@ -71,7 +71,7 @@
  "pagina": [
   {
    "nome": "/",
-   "paginas": 52,
+   "paginas": 56,
    "visitas": 51
   }
  ]
