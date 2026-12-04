@@ -136,7 +136,7 @@ export async function montarCartoes(dados, agora = Date.now(), log = console.log
     if (!pasta) continue;
     ficam.add(pasta);
     const html = htmlCartao(j, dados.escudoFlamengo ?? 'escudos/flamengo.png');
-    const hash = createHash('sha1').update(`${VERSAO_DESENHO}|${html}|${paginaDoJogo(j, pasta, '')}`).digest('hex');
+    const hash = createHash('sha1').update(`${VERSAO_DESENHO}|${html.replaceAll(pathToFileURL(RAIZ).href, '')}|${paginaDoJogo(j, pasta, '')}`).digest('hex');
     const arqPag = `j/${pasta}/index.html`;
     if (existsSync(arqPag) && existsSync(`j/${pasta}/cartao.jpg`) && readFileSync(arqPag, 'utf8').includes(`content="${hash}"`)) continue;
     if (!nav) { nav = await abrirNavegador(); pagina = await nav.newPage({ viewport: { width: 1200, height: 630 } }); }
