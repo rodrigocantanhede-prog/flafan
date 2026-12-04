@@ -15,6 +15,7 @@ import { lerFerj } from './ferj.mjs';
 import { lerJogosCbv } from './cbv.mjs';
 import { lerTabelasOficiais, lerJogosLnb } from './tabelas-oficiais.mjs';
 import { lerSiteFlamengo } from './site-flamengo.mjs';
+import { pastaDoJogo } from './cartoes.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(RAIZ, 'data');
@@ -815,6 +816,8 @@ async function main() {
   }
   for (const l of linhasTabela) { delete l.modalidade; delete l.adversario; delete l.escudoAdvUrl; delete l.escudoReserva; if (l.escudoAdv) { l.escudo = l.escudoAdv; delete l.escudoAdv; } }
 
+  // jogos que já têm cartão de compartilhamento (j/<id>/, feito por scripts/cartoes.mjs): o app usa esse link ao compartilhar
+  for (const j of jogos) { const p = pastaDoJogo(j.id); if (p && existsSync(path.join(RAIZ, 'j', p, 'index.html'))) j.cartao = `j/${p}/`; }
   const saida = { atualizadoEm: new Date().toISOString(), exemplo: args.includes('--exemplo'), avisos: problemas, escudoFlamengo, jogos };
   const semData = (o) => JSON.stringify({ ...o, atualizadoEm: null });
   const tabelasNovas = { atualizadoEm: saida.atualizadoEm, escudoFlamengo, campeonatos };

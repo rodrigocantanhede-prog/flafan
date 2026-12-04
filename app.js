@@ -832,7 +832,9 @@ function textoDoJogo(j) {
 async function compartilharJogo(id) {
   const j = estado.jogos.find((x) => x.id === id);
   if (!j) return;
-  const url = `${location.origin}${location.pathname.replace(/index\.html$/, '')}?jogo=${encodeURIComponent(j.id)}`;
+  const base = `${location.origin}${location.pathname.replace(/index\.html$/, '')}`;
+  // com cartão (j/<id>/), o WhatsApp mostra a prévia com escudos, horário e canal
+  const url = j.cartao ? `${base}${j.cartao}` : `${base}?jogo=${encodeURIComponent(j.id)}`;
   const texto = `${textoDoJogo(j)}\n\nVeja no RubroNegro+:`;
   try { if (navigator.share) { await navigator.share({ title: 'RubroNegro+', text: texto, url }); return; } }
   catch (e) { if (e?.name === 'AbortError') return; }
