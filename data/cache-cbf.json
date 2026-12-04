@@ -822,9 +822,7 @@
   "semHora": false,
   "local": "Maracanã - Rio de Janeiro - RJ",
   "mandante": true,
-  "transmissao": [
-   "Premiere"
-  ],
+  "transmissao": [],
   "placar": {
    "flamengo": 0,
    "adversario": 0
