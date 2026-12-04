@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T09:37:03.371Z",
+ "atualizadoEm": "2026-12-04T00:02:32.013Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -2051,12 +2051,12 @@
     {
      "pos": 1,
      "time": "Sesc RJ Flamengo",
-     "j": 7,
-     "v": 7,
+     "j": 8,
+     "v": 8,
      "e": null,
      "d": 0,
      "sg": null,
-     "pts": 21
+     "pts": 24
     },
     {
      "pos": 2,
@@ -2116,10 +2116,10 @@
     {
      "pos": 7,
      "time": "Pinheiros",
-     "j": 7,
+     "j": 8,
      "v": 4,
      "e": null,
-     "d": 3,
+     "d": 4,
      "sg": null,
      "pts": 9,
      "escudo": "escudos/volei-pinheiros-ef805a.png"

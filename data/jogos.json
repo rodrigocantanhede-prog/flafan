@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T09:37:03.371Z",
+ "atualizadoEm": "2026-12-04T00:02:32.013Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4114,8 +4114,11 @@
    "transmissao": [
     "SporTV 2"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
    "fonte": "automatica",
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
