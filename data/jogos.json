@@ -1,10 +1,9 @@
 {
- "atualizadoEm": "2026-12-05T20:37:44.252Z",
+ "atualizadoEm": "2026-12-06T00:02:20.918Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3608,7 +3607,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4185,7 +4184,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6577",
    "categoria": "Sub-15",
-   "observacao": "Jogo de ida: Fluminense 1 x 2 Flamengo",
+   "observacao": "Flamengo campeão da Copa Rio Sub-15 (3 x 1 no agregado). Jogo de ida: Fluminense 1 x 2 Flamengo",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
    "cartao": "j/ferj-6577/"
   },
