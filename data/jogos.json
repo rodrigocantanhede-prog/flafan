@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06T00:02:20.918Z",
+ "atualizadoEm": "2026-12-06T09:36:02.505Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4193,8 +4193,11 @@
    "transmissao": [
     "Basquete TV (YouTube)"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 91,
+    "adversario": 92
+   },
+   "status": "encerrado",
    "mandante": true,
    "local": "Maracanãzinho, Rio de Janeiro",
    "competicao": "Liga Sul-Americana – Final Four (semifinal)",
@@ -4203,10 +4206,29 @@
    "adversario": "Nacional (Uruguai)",
    "inicio": "2026-12-05T19:10:00-03:00",
    "semHora": false,
-   "observacao": "Se vencer, decide o título no domingo (6/12), às 19h10",
+   "observacao": "Nacional na final; Flamengo disputa o 3º lugar no domingo (6/12), às 16h10",
    "fonteInfo": "Site do Flamengo (programação do Final Four); FIBA; LNB",
    "escudoAdv": "escudos/basquete-nacional-uruguai-0bffbc.webp",
    "cartao": "j/m-466b5f111b/"
+  },
+  {
+   "id": "m-809004b96a",
+   "transmissao": [
+    "Basquete TV (YouTube)"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "mandante": true,
+   "local": "Maracanãzinho, Rio de Janeiro",
+   "competicao": "Liga Sul-Americana – Final Four (3º lugar)",
+   "fonte": "manual",
+   "modalidade": "basquete",
+   "adversario": "CAIXA/Brasília",
+   "inicio": "2026-12-06T16:10:00-03:00",
+   "semHora": false,
+   "fonteInfo": "Site do Flamengo",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "cartao": "j/m-809004b96a/"
   },
   {
    "id": "cbv-2585048",

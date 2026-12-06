@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06T00:02:20.918Z",
+ "atualizadoEm": "2026-12-06T09:36:02.505Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 05/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 06/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 05/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 06/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 05/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 06/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 05/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 06/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 05/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 06/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -1821,7 +1821,7 @@
    "modalidade": "basquete",
    "fonte": "automatica",
    "fonteInfo": "LNB",
-   "atualizado": "em 05/12/2026 (site da LNB)",
+   "atualizado": "em 06/12/2026 (site da LNB)",
    "linhas": [
     {
      "pos": 1,
@@ -2046,7 +2046,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 05/12/2026 (site da CBV)",
+   "atualizado": "em 06/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,
@@ -2105,10 +2105,10 @@
     {
      "pos": 6,
      "time": "Brusque Vôlei",
-     "j": 7,
+     "j": 8,
      "v": 3,
      "e": null,
-     "d": 4,
+     "d": 5,
      "sg": null,
      "pts": 11,
      "escudo": "escudos/volei-brusque-volei-ceea88.png"
@@ -2137,6 +2137,17 @@
     },
     {
      "pos": 9,
+     "time": "Fluminense",
+     "j": 8,
+     "v": 2,
+     "e": null,
+     "d": 6,
+     "sg": null,
+     "pts": 8,
+     "escudo": "escudos/volei-fluminense-e61ebe.png"
+    },
+    {
+     "pos": 10,
      "time": "Paulistano Barueri",
      "j": 9,
      "v": 2,
@@ -2145,17 +2156,6 @@
      "sg": null,
      "pts": 7,
      "escudo": "escudos/volei-paulistano-barueri-eccc6c.png"
-    },
-    {
-     "pos": 10,
-     "time": "Fluminense",
-     "j": 7,
-     "v": 1,
-     "e": null,
-     "d": 6,
-     "sg": null,
-     "pts": 5,
-     "escudo": "escudos/volei-fluminense-e61ebe.png"
     },
     {
      "pos": 11,

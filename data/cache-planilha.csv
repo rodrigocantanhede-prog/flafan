@@ -35,7 +35,7 @@ id,modalidade,adversario,competicao,data,hora,local,mando,onde_assistir,placar_f
 ,Basquete,CAIXA/Brasília,Liga Sul-Americana – quartas (Grupo F),14/11/2026,18:10,Coliseo Universidad de Medellín (Colômbia),casa,Basquete TV,83,84,encerrado,,"Jogo em quadra neutra, em Medellín",,Site do Flamengo; LNB; Lance
 ,Futebol feminino,Internacional,Copa do Brasil Feminina – final (volta),15/11/2026,16:00,"Beira-Rio, Porto Alegre",fora,Lance!TV,0,1,encerrado,,Internacional campeã (4 x 1 no agregado),,CBF (tabela detalhada); Gazeta Esportiva; Terra
 ,Basquete,Boca Juniors,Liga Sul-Americana – quartas (Grupo F),15/11/2026,18:10,Coliseo Universidad de Medellín (Colômbia),fora,Basquete TV,82,74,encerrado,,Classificado para o Final Four (5 e 6/12),,Netfla; Basquet Plus; LNB
-,Basquete,Nacional (Uruguai),Liga Sul-Americana – Final Four (semifinal),05/12/2026,19:10,"Maracanãzinho, Rio de Janeiro",casa,Basquete TV (YouTube),,,agendado,,"Se vencer, decide o título no domingo (6/12), às 19h10",https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Club_Nacional_de_Football_logo.svg/330px-Club_Nacional_de_Football_logo.svg.png,Site do Flamengo (programação do Final Four); FIBA; LNB
+,Basquete,Nacional (Uruguai),Liga Sul-Americana – Final Four (semifinal),05/12/2026,19:10,"Maracanãzinho, Rio de Janeiro",casa,Basquete TV (YouTube),91,92,encerrado,,"Nacional na final; Flamengo disputa o 3º lugar no domingo (6/12), às 16h10",https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Club_Nacional_de_Football_logo.svg/330px-Club_Nacional_de_Football_logo.svg.png,Site do Flamengo (programação do Final Four); FIBA; LNB
 ,Futebol feminino,Botafogo,Carioca Feminino,18/11/2026,,,,,2,1,encerrado,,,,FERJ; Site do Flamengo
 ,Futebol feminino,Vasco da Gama,Carioca Feminino,21/11/2026,,,,VascoTV (YouTube),,,,,,,Vasco (nota oficial); NetVasco; SuperVasco
 ,Futebol Sub-17,Vasco da Gama,Copa Rio Sub-17 – semifinal (ida),18/11/2026,,,,,,,,,,,FERJ
@@ -47,3 +47,4 @@ id,modalidade,adversario,competicao,data,hora,local,mando,onde_assistir,placar_f
 ,Futebol feminino,Fluminense,Carioca Feminino,24/11/2026,,,,Flamengo TV (YouTube),,,,,,,FERJ; Oficina da Net; O Paraná
 ,Futebol feminino,Fluminense,Carioca Feminino – final (ida),27/11/2026,,,,Flamengo TV (YouTube),,,,,,,FERJ; Terra; 365Scores; Maricá Info
 ,Futebol feminino,Fluminense,Carioca Feminino – final (volta),30/11/2026,,,,FluTV (YouTube),,,,,Fluminense campeão (4 x 2 no agregado); Flamengo vice-campeão,,FERJ; Site do Fluminense; Netflu
+,Basquete,CAIXA/Brasília,Liga Sul-Americana – Final Four (3º lugar),06/12/2026,16:10,"Maracanãzinho, Rio de Janeiro",casa,Basquete TV (YouTube),,,agendado,,,,Site do Flamengo
