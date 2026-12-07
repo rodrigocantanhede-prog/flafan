@@ -1,10 +1,9 @@
 {
- "atualizadoEm": "2026-12-06T09:37:51.164Z",
+ "atualizadoEm": "2026-12-07T00:02:37.487Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3244,8 +3243,7 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png",
-   "cartao": "j/cbv-2585015/"
+   "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png"
   },
   {
    "id": "ferj-6215",
@@ -3607,7 +3605,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4227,7 +4225,7 @@
    "inicio": "2026-12-06T16:10:00-03:00",
    "semHora": false,
    "fonteInfo": "Site do Flamengo",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
@@ -4762,7 +4760,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-unifacisa-a5807a.png"
+   "escudoAdv": "escudos/basquete-unifacisa-a5807a.png",
+   "cartao": "j/lnb-27427/"
   },
   {
    "id": "cbv-2601598",
