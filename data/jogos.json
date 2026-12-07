@@ -1,10 +1,9 @@
 {
- "atualizadoEm": "2026-12-07T02:37:40.098Z",
+ "atualizadoEm": "2026-12-07T09:36:17.432Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3606,7 +3605,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4205,7 +4204,7 @@
    "adversario": "Nacional (Uruguai)",
    "inicio": "2026-12-05T19:10:00-03:00",
    "semHora": false,
-   "observacao": "Nacional na final; Flamengo disputa o 3º lugar no domingo (6/12), às 16h10",
+   "observacao": "Nacional na final; Flamengo terminou em 3º lugar",
    "fonteInfo": "Site do Flamengo (programação do Final Four); FIBA; LNB",
    "escudoAdv": "escudos/basquete-nacional-uruguai-0bffbc.webp",
    "cartao": "j/m-466b5f111b/"
@@ -4215,8 +4214,11 @@
    "transmissao": [
     "Basquete TV (YouTube)"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 106,
+    "adversario": 95
+   },
+   "status": "encerrado",
    "mandante": true,
    "local": "Maracanãzinho, Rio de Janeiro",
    "competicao": "Liga Sul-Americana – Final Four (3º lugar)",
@@ -4225,8 +4227,9 @@
    "adversario": "CAIXA/Brasília",
    "inicio": "2026-12-06T16:10:00-03:00",
    "semHora": false,
-   "fonteInfo": "Site do Flamengo",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "observacao": "Flamengo 3º lugar da Liga Sul-Americana",
+   "fonteInfo": "Site do Flamengo; Lance",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
