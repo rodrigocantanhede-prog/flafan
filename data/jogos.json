@@ -1,9 +1,10 @@
 {
- "atualizadoEm": "2026-12-07T09:36:17.432Z",
+ "atualizadoEm": "2026-12-07T13:40:41.890Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
+  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3264,8 +3265,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6215",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png",
-   "cartao": "j/ferj-6215/"
+   "escudoAdv": "escudos/futebol-nova-cidade-0ef074.png"
   },
   {
    "id": "ferj-6472",
@@ -3286,8 +3286,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6472",
    "categoria": "Sub-20",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
-   "cartao": "j/ferj-6472/"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "ferj-6189",
@@ -3605,7 +3604,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4229,7 +4228,7 @@
    "semHora": false,
    "observacao": "Flamengo 3º lugar da Liga Sul-Americana",
    "fonteInfo": "Site do Flamengo; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
