@@ -1,9 +1,10 @@
 {
- "atualizadoEm": "2026-12-07T00:02:37.487Z",
+ "atualizadoEm": "2026-12-07T02:37:40.098Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
-  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura."
+  "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
+  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3605,7 +3606,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4225,7 +4226,7 @@
    "inicio": "2026-12-06T16:10:00-03:00",
    "semHora": false,
    "fonteInfo": "Site do Flamengo",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
