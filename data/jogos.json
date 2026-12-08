@@ -1,10 +1,11 @@
 {
- "atualizadoEm": "2026-12-07T18:02:18.182Z",
+ "atualizadoEm": "2026-12-08T03:36:14.105Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura."
+  "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura.",
+  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3330,8 +3331,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png",
-   "cartao": "j/lnb-27159/"
+   "escudoAdv": "escudos/basquete-pato-basquete-d43cc6.png"
   },
   {
    "id": "cbf-835451",
@@ -3353,8 +3353,7 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/flamengo-x-bahia/835451",
    "observacao": "Classificado para a final inédita da Copa do Brasil Feminina",
-   "escudoAdv": "escudos/futebol-bahia-9eba69.png",
-   "cartao": "j/cbf-835451/"
+   "escudoAdv": "escudos/futebol-bahia-9eba69.png"
   },
   {
    "id": "lnb-27164",
@@ -3603,7 +3602,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-70f8b20602/"
   },
   {
@@ -4227,7 +4226,7 @@
    "semHora": false,
    "observacao": "Flamengo 3º lugar da Liga Sul-Americana",
    "fonteInfo": "Site do Flamengo; Lance",
-   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
+   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
