@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-09T09:36:08.865Z",
+ "atualizadoEm": "2026-12-09T14:59:06.376Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -2051,12 +2051,12 @@
     {
      "pos": 1,
      "time": "Sesc RJ Flamengo",
-     "j": 8,
-     "v": 8,
+     "j": 9,
+     "v": 9,
      "e": null,
      "d": 0,
      "sg": null,
-     "pts": 24
+     "pts": 27
     },
     {
      "pos": 2,
@@ -2083,10 +2083,10 @@
     {
      "pos": 4,
      "time": "Gerdau Minas",
-     "j": 8,
+     "j": 9,
      "v": 6,
      "e": null,
-     "d": 2,
+     "d": 3,
      "sg": null,
      "pts": 18,
      "escudo": "escudos/volei-gerdau-minas-ccd06c.png"
@@ -2104,6 +2104,17 @@
     },
     {
      "pos": 6,
+     "time": "Batavo Mackenzie",
+     "j": 9,
+     "v": 4,
+     "e": null,
+     "d": 5,
+     "sg": null,
+     "pts": 12,
+     "escudo": "escudos/volei-batavo-mackenzie-ad5725.png"
+    },
+    {
+     "pos": 7,
      "time": "Brusque Vôlei",
      "j": 8,
      "v": 3,
@@ -2114,26 +2125,15 @@
      "escudo": "escudos/volei-brusque-volei-ceea88.png"
     },
     {
-     "pos": 7,
-     "time": "Pinheiros",
-     "j": 8,
-     "v": 4,
-     "e": null,
-     "d": 4,
-     "sg": null,
-     "pts": 9,
-     "escudo": "escudos/volei-pinheiros-ef805a.png"
-    },
-    {
      "pos": 8,
-     "time": "Batavo Mackenzie",
-     "j": 8,
-     "v": 3,
+     "time": "Pinheiros",
+     "j": 9,
+     "v": 4,
      "e": null,
      "d": 5,
      "sg": null,
      "pts": 9,
-     "escudo": "escudos/volei-batavo-mackenzie-ad5725.png"
+     "escudo": "escudos/volei-pinheiros-ef805a.png"
     },
     {
      "pos": 9,
