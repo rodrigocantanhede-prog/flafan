@@ -187,8 +187,11 @@
   "transmissao": [
    "SporTV"
   ],
-  "placar": null,
-  "status": "agendado",
+  "placar": {
+   "flamengo": 3,
+   "adversario": 1
+  },
+  "status": "encerrado",
   "fonte": "automatica",
   "fonteInfo": "CBV",
   "tabela": "Superliga Feminina",
