@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08T18:01:50.797Z",
+ "atualizadoEm": "2026-12-09T01:54:47.112Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4783,7 +4783,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-pinheiros-ef805a.png"
+   "escudoAdv": "escudos/volei-pinheiros-ef805a.png",
+   "cartao": "j/cbv-2601598/"
   },
   {
    "id": "lnb-27432",

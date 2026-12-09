@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08T18:01:50.797Z",
+ "atualizadoEm": "2026-12-09T01:54:47.112Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -1921,13 +1921,13 @@
     {
      "pos": 9,
      "time": "Ceisc/União Corinthians",
-     "j": 11,
+     "j": 12,
      "v": 6,
      "e": null,
-     "d": 5,
-     "sg": -4,
-     "pts": 17,
-     "ap": 55,
+     "d": 6,
+     "sg": -11,
+     "pts": 18,
+     "ap": 50,
      "escudo": "escudos/basquete-ceisc-uniao-corinthians-bce2f9.png"
     },
     {
@@ -1992,6 +1992,18 @@
     },
     {
      "pos": 15,
+     "time": "Basket Osasco",
+     "j": 10,
+     "v": 2,
+     "e": null,
+     "d": 8,
+     "sg": -102,
+     "pts": 12,
+     "ap": 20,
+     "escudo": "escudos/basquete-basket-osasco-449453.png"
+    },
+    {
+     "pos": 16,
      "time": "Caxias do Sul Basquete",
      "j": 11,
      "v": 2,
@@ -2003,7 +2015,7 @@
      "escudo": "escudos/basquete-caxias-do-sul-basquete-fa3743.png"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "time": "Pato Basquete",
      "j": 12,
      "v": 2,
@@ -2015,7 +2027,7 @@
      "escudo": "escudos/basquete-pato-basquete-d43cc6.png"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "time": "Basquete Cearense",
      "j": 12,
      "v": 2,
@@ -2025,18 +2037,6 @@
      "pts": 14,
      "ap": 17,
      "escudo": "escudos/basquete-basquete-cearense-8b0fd2.png"
-    },
-    {
-     "pos": 18,
-     "time": "Basket Osasco",
-     "j": 9,
-     "v": 1,
-     "e": null,
-     "d": 8,
-     "sg": -109,
-     "pts": 10,
-     "ap": 11,
-     "escudo": "escudos/basquete-basket-osasco-449453.png"
     }
    ],
    "nota": "Ordem pelo aproveitamento (% de vitórias), como no site da LNB. SG = saldo de cestas."
