@@ -1,12 +1,11 @@
 {
- "atualizadoEm": "2026-12-10T17:02:22.761Z",
+ "atualizadoEm": "2026-12-10T17:04:35.128Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
   "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha.",
-  "Falha ao ler a planilha (fetch failed) — usei a última cópia boa."
+  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -4264,12 +4263,16 @@
    "local": "José Bastos Padilha",
    "mandante": true,
    "transmissao": [],
-   "placar": null,
-   "status": "agendado",
-   "fonte": "automatica",
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6527",
    "categoria": "Sub-16",
+   "observacao": "Jogo de ida: Vasco 1 x 2 Flamengo",
    "escudoAdv": "escudos/futebol-vasco-da-gama.png",
    "cartao": "j/ferj-6527/"
   },
