@@ -1,13 +1,8 @@
 {
- "atualizadoEm": "2026-12-10T22:59:28.123Z",
+ "atualizadoEm": "2026-12-11T09:36:34.154Z",
  "exemplo": false,
  "avisos": [
-  "CBF (Brasileiro Sub-20 2026, jogos): The operation was aborted due to timeout",
-  "CBF (Copa do Brasil Sub-15 2026, jogos): The operation was aborted due to timeout",
-  "CBF (Copa do Brasil Feminina 2026, jogos): The operation was aborted due to timeout",
-  "CBF (Brasileiro Feminino Sub-20 2026, jogos): The operation was aborted due to timeout",
-  "CBF (Brasileiro Feminino Sub-17 2026, jogos): The operation was aborted due to timeout",
-  "CBF (tabela Brasileiro Feminino Sub-17): The operation was aborted due to timeout — mantive a publicada antes.",
+  "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
   "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura."
  ],
@@ -1534,29 +1529,6 @@
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
-   "id": "cbf-834461",
-   "modalidade": "base",
-   "adversario": "São Paulo",
-   "competicao": "Brasileiro Sub-17",
-   "inicio": "2026-06-09T15:00:00-03:00",
-   "semHora": false,
-   "local": "Marcelo Portugal - Cotia - SP",
-   "mandante": false,
-   "transmissao": [],
-   "placar": {
-    "flamengo": 1,
-    "adversario": 1
-   },
-   "status": "encerrado",
-   "fonte": "automatica",
-   "fonteInfo": "CBF",
-   "campeonatoCbf": "campeonato-brasileiro/sub-17",
-   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/sub-17/2026/sao-paulo-x-flamengo/834461",
-   "categoria": "Sub-17",
-   "tabela": "Brasileiro Sub-17",
-   "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
-  },
-  {
    "id": "cbf-832654",
    "modalidade": "base",
    "adversario": "Athletico Paranaense",
@@ -1578,6 +1550,29 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-athletico-paranaense.png"
+  },
+  {
+   "id": "cbf-834461",
+   "modalidade": "base",
+   "adversario": "São Paulo",
+   "competicao": "Brasileiro Sub-17",
+   "inicio": "2026-06-09T15:00:00-03:00",
+   "semHora": false,
+   "local": "Marcelo Portugal - Cotia - SP",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF",
+   "campeonatoCbf": "campeonato-brasileiro/sub-17",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/sub-17/2026/sao-paulo-x-flamengo/834461",
+   "categoria": "Sub-17",
+   "tabela": "Brasileiro Sub-17",
+   "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
   },
   {
    "id": "cbf-834470",
@@ -3380,8 +3375,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png",
-   "cartao": "j/lnb-27164/"
+   "escudoAdv": "escudos/basquete-sesi-franca-c08c49.png"
   },
   {
    "id": "ferj-6229",
@@ -4292,8 +4286,11 @@
    "transmissao": [
     "SporTV"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 96,
+    "adversario": 84
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
