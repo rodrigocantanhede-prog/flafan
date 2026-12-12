@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11T09:38:37.508Z",
+ "atualizadoEm": "2026-12-12T05:56:53.578Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -3418,8 +3418,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6195",
    "categoria": "Sub-17",
-   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
-   "cartao": "j/ferj-6195/"
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
   },
   {
    "id": "cbf-835472",
@@ -3442,8 +3441,7 @@
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/flamengo-x-internacional/835472",
-   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp",
-   "cartao": "j/cbf-835472/"
+   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
   },
   {
    "id": "cbv-2609566",
@@ -4813,7 +4811,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-basket-osasco-449453.png"
+   "escudoAdv": "escudos/basquete-basket-osasco-449453.png",
+   "cartao": "j/lnb-27432/"
   },
   {
    "id": "cbv-2601606",
