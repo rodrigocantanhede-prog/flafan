@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12T22:01:59.911Z",
+ "atualizadoEm": "2026-12-13T09:36:33.044Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 12/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 13/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 12/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 13/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 12/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 13/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 12/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 13/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 12/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 13/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -1821,7 +1821,7 @@
    "modalidade": "basquete",
    "fonte": "automatica",
    "fonteInfo": "LNB",
-   "atualizado": "em 12/12/2026 (site da LNB)",
+   "atualizado": "em 13/12/2026 (site da LNB)",
    "linhas": [
     {
      "pos": 1,
@@ -1850,13 +1850,13 @@
     {
      "pos": 3,
      "time": "Mogi Basquete",
-     "j": 10,
-     "v": 8,
+     "j": 11,
+     "v": 9,
      "e": null,
      "d": 2,
-     "sg": 86,
-     "pts": 18,
-     "ap": 80,
+     "sg": 130,
+     "pts": 20,
+     "ap": 82,
      "escudo": "escudos/basquete-mogi-basquete-daf842.png"
     },
     {
@@ -1944,18 +1944,6 @@
     },
     {
      "pos": 11,
-     "time": "Botafogo",
-     "j": 10,
-     "v": 4,
-     "e": null,
-     "d": 6,
-     "sg": -31,
-     "pts": 14,
-     "ap": 40,
-     "escudo": "escudos/basquete-botafogo-a485c5.png"
-    },
-    {
-     "pos": 12,
      "time": "Paulistano",
      "j": 11,
      "v": 4,
@@ -1965,6 +1953,18 @@
      "pts": 15,
      "ap": 36,
      "escudo": "escudos/basquete-paulistano-d2670e.png"
+    },
+    {
+     "pos": 12,
+     "time": "Botafogo",
+     "j": 11,
+     "v": 4,
+     "e": null,
+     "d": 7,
+     "sg": -75,
+     "pts": 15,
+     "ap": 36,
+     "escudo": "escudos/basquete-botafogo-a485c5.png"
     },
     {
      "pos": 13,
@@ -2046,7 +2046,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 12/12/2026 (site da CBV)",
+   "atualizado": "em 13/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,
@@ -2071,6 +2071,17 @@
     },
     {
      "pos": 3,
+     "time": "Gerdau Minas",
+     "j": 10,
+     "v": 7,
+     "e": null,
+     "d": 3,
+     "sg": null,
+     "pts": 21,
+     "escudo": "escudos/volei-gerdau-minas-ccd06c.png"
+    },
+    {
+     "pos": 4,
      "time": "Dentil Praia Clube",
      "j": 9,
      "v": 7,
@@ -2079,17 +2090,6 @@
      "sg": null,
      "pts": 20,
      "escudo": "escudos/volei-dentil-praia-clube-6702d5.png"
-    },
-    {
-     "pos": 4,
-     "time": "Gerdau Minas",
-     "j": 9,
-     "v": 6,
-     "e": null,
-     "d": 3,
-     "sg": null,
-     "pts": 18,
-     "escudo": "escudos/volei-gerdau-minas-ccd06c.png"
     },
     {
      "pos": 5,
@@ -2138,10 +2138,10 @@
     {
      "pos": 9,
      "time": "Pinheiros",
-     "j": 9,
+     "j": 10,
      "v": 4,
      "e": null,
-     "d": 5,
+     "d": 6,
      "sg": null,
      "pts": 9,
      "escudo": "escudos/volei-pinheiros-ef805a.png"

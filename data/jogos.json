@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12T22:01:59.911Z",
+ "atualizadoEm": "2026-12-13T09:36:33.044Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -3464,8 +3464,7 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "ingresso": "https://www.guicheweb.com.br/sesc-rj-flamengo-x-fluminense_56611",
-   "escudoAdv": "escudos/volei-fluminense-9265d1.png",
-   "cartao": "j/cbv-2609566/"
+   "escudoAdv": "escudos/volei-fluminense-9265d1.png"
   },
   {
    "id": "ferj-6526",
@@ -4307,8 +4306,11 @@
     "Xsports",
     "Flamengo TV"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 80,
+    "adversario": 81
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
