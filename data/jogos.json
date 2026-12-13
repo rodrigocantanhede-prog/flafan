@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T09:38:22.173Z",
+ "atualizadoEm": "2026-12-13T18:02:06.248Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -3486,8 +3486,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6526",
    "categoria": "Sub-16",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
-   "cartao": "j/ferj-6526/"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "m-9067298e6b",
@@ -4346,12 +4345,14 @@
    "competicao": "NBB",
    "inicio": "2026-12-15T20:00:00-03:00",
    "semHora": false,
-   "local": "Maracanãzinho",
+   "local": "Maracanãzinho, Rio de Janeiro",
    "mandante": true,
-   "transmissao": [],
+   "transmissao": [
+    "ESPN"
+   ],
    "placar": null,
    "status": "agendado",
-   "fonte": "automatica",
+   "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-corinthians-c187b9.png",
