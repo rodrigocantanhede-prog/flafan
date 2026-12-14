@@ -1,8 +1,8 @@
 {
- "atualizadoEm": "2026-12-14T17:34:52.710Z",
+ "atualizadoEm": "2026-12-14T18:01:54.843Z",
  "exemplo": false,
  "avisos": [
-  "CBF (tabela Brasileiro Feminino Sub-17): The operation was aborted due to timeout — mantive a publicada antes.",
+  "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
   "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura."
  ],
@@ -3569,8 +3569,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6235",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-bangu-037a9f.png",
-   "cartao": "j/ferj-6235/"
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
   },
   {
    "id": "m-70f8b20602",
