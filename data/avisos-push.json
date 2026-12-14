@@ -5,5 +5,12 @@
   "inicio": "2026-12-14T21:00:00-03:00",
   "titulo": "Flamengo x Dentil Praia Clube às 21:00",
   "corpo": "Superliga Feminina · 📺 SporTV 2 · 📍 Maracanãzinho, Rio de Janeiro"
+ },
+ "basquete||2026-12-15|Corinthians": {
+  "id": "95ed325e-6f9c-4738-95c1-c41b61c47e0c",
+  "quando": "2026-12-15T22:00:00Z",
+  "inicio": "2026-12-15T20:00:00-03:00",
+  "titulo": "Flamengo x Corinthians às 20:00",
+  "corpo": "NBB · 📺 ESPN · 📍 Maracanãzinho, Rio de Janeiro"
  }
 }
