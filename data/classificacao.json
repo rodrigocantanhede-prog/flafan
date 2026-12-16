@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T18:02:10.394Z",
+ "atualizadoEm": "2026-12-16T07:00:53.006Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 15/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 16/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 15/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 15/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 15/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 15/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -2028,7 +2028,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 15/12/2026 (site da CBV)",
+   "atualizado": "em 16/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,
@@ -2086,6 +2086,17 @@
     },
     {
      "pos": 6,
+     "time": "Batavo Mackenzie",
+     "j": 10,
+     "v": 5,
+     "e": null,
+     "d": 5,
+     "sg": null,
+     "pts": 15,
+     "escudo": "escudos/volei-batavo-mackenzie-ad5725.png"
+    },
+    {
+     "pos": 7,
      "time": "Fluminense",
      "j": 10,
      "v": 4,
@@ -2094,17 +2105,6 @@
      "sg": null,
      "pts": 14,
      "escudo": "escudos/volei-fluminense-e61ebe.png"
-    },
-    {
-     "pos": 7,
-     "time": "Batavo Mackenzie",
-     "j": 9,
-     "v": 4,
-     "e": null,
-     "d": 5,
-     "sg": null,
-     "pts": 12,
-     "escudo": "escudos/volei-batavo-mackenzie-ad5725.png"
     },
     {
      "pos": 8,
@@ -2142,10 +2142,10 @@
     {
      "pos": 11,
      "time": "Sancor Seguros Vôlei",
-     "j": 9,
+     "j": 10,
      "v": 1,
      "e": null,
-     "d": 8,
+     "d": 9,
      "sg": null,
      "pts": 4,
      "escudo": "escudos/volei-sancor-seguros-volei-a16700.png"

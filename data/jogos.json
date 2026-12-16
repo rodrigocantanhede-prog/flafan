@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T18:02:10.394Z",
+ "atualizadoEm": "2026-12-16T07:00:53.006Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -3616,8 +3616,7 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/internacional-x-flamengo/835473",
    "observacao": "Internacional campeã (4 x 1 no agregado)",
-   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp",
-   "cartao": "j/cbf-835473/"
+   "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
   },
   {
    "id": "m-a81a57701d",
@@ -3639,8 +3638,7 @@
    "semHora": false,
    "observacao": "Classificado para o Final Four (5 e 6/12)",
    "fonteInfo": "Netfla; Basquet Plus; LNB",
-   "escudoAdv": "escudos/basquete-boca-juniors.png",
-   "cartao": "j/m-a81a57701d/"
+   "escudoAdv": "escudos/basquete-boca-juniors.png"
   },
   {
    "id": "e-99864950cc",
