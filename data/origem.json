@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-16T07:01:07.215Z",
+ "atualizadoEm": "2026-12-16T09:36:13.032Z",
  "de": "2026-12-09",
  "ate": "2026-12-16",
  "origem": [
@@ -36,12 +36,38 @@
    "visitas": 22
   }
  ],
- "pais": [],
+ "pais": [
+  {
+   "nome": "BR",
+   "paginas": 18,
+   "visitas": 14
+  },
+  {
+   "nome": "US",
+   "paginas": 16,
+   "visitas": 16
+  },
+  {
+   "nome": "CN",
+   "paginas": 9,
+   "visitas": 9
+  },
+  {
+   "nome": "SE",
+   "paginas": 2,
+   "visitas": 2
+  },
+  {
+   "nome": "NO",
+   "paginas": 1,
+   "visitas": 1
+  }
+ ],
  "pagina": [
   {
    "nome": "/",
-   "paginas": 40,
-   "visitas": 40
+   "paginas": 46,
+   "visitas": 42
   }
  ]
 }
