@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T06:05:09.477Z",
+ "atualizadoEm": "2026-12-17T09:39:05.844Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
@@ -4363,12 +4363,14 @@
    "competicao": "NBB",
    "inicio": "2026-12-17T20:00:00-03:00",
    "semHora": false,
-   "local": "Maracanãzinho",
+   "local": "Maracanãzinho, Rio de Janeiro",
    "mandante": true,
-   "transmissao": [],
+   "transmissao": [
+    "SporTV"
+   ],
    "placar": null,
    "status": "agendado",
-   "fonte": "automatica",
+   "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-paulistano-d2670e.png",
