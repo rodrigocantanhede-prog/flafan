@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T13:18:50.904Z",
+ "atualizadoEm": "2026-12-17T19:05:40.624Z",
  "porDia": [
   {
    "dia": "2026-12-10",
@@ -91,6 +91,19 @@
    "lcpGood": 2,
    "lcpNeedsImprovement": 0,
    "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-17",
+   "medicoes": 4,
+   "clsGood": 1,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 1,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 1,
+   "lcpNeedsImprovement": 2,
+   "lcpPoor": 1
   }
  ]
 }
