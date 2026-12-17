@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-16T18:05:07.140Z",
+ "atualizadoEm": "2026-12-17T06:05:09.477Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 16/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 17/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 17/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 17/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 17/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 16/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 17/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -1821,7 +1821,7 @@
    "modalidade": "basquete",
    "fonte": "automatica",
    "fonteInfo": "LNB",
-   "atualizado": "em 16/12/2026 (site da LNB)",
+   "atualizado": "em 17/12/2026 (site da LNB)",
    "linhas": [
     {
      "pos": 1,
@@ -1838,25 +1838,25 @@
     {
      "pos": 2,
      "time": "Unifacisa",
-     "j": 13,
-     "v": 11,
+     "j": 14,
+     "v": 12,
      "e": null,
      "d": 2,
-     "sg": 115,
-     "pts": 24,
-     "ap": 85,
+     "sg": 126,
+     "pts": 26,
+     "ap": 86,
      "escudo": "escudos/basquete-unifacisa-a5807a.png"
     },
     {
      "pos": 3,
      "time": "Mogi Basquete",
-     "j": 11,
-     "v": 9,
+     "j": 12,
+     "v": 10,
      "e": null,
      "d": 2,
-     "sg": 130,
-     "pts": 20,
-     "ap": 82,
+     "sg": 144,
+     "pts": 22,
+     "ap": 83,
      "escudo": "escudos/basquete-mogi-basquete-daf842.png"
     },
     {
@@ -1909,13 +1909,13 @@
     {
      "pos": 8,
      "time": "CAIXA/Brasília Basquete",
-     "j": 11,
-     "v": 6,
+     "j": 12,
+     "v": 7,
      "e": null,
      "d": 5,
-     "sg": 14,
-     "pts": 17,
-     "ap": 55,
+     "sg": 29,
+     "pts": 19,
+     "ap": 58,
      "escudo": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
     },
     {
@@ -1932,18 +1932,6 @@
     },
     {
      "pos": 10,
-     "time": "Itatiaiuçu Cruzeiro Basquete",
-     "j": 12,
-     "v": 5,
-     "e": null,
-     "d": 7,
-     "sg": -14,
-     "pts": 17,
-     "ap": 42,
-     "escudo": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
-    },
-    {
-     "pos": 11,
      "time": "Botafogo",
      "j": 12,
      "v": 5,
@@ -1953,6 +1941,18 @@
      "pts": 17,
      "ap": 42,
      "escudo": "escudos/basquete-botafogo-a485c5.png"
+    },
+    {
+     "pos": 11,
+     "time": "Itatiaiuçu Cruzeiro Basquete",
+     "j": 13,
+     "v": 5,
+     "e": null,
+     "d": 8,
+     "sg": -28,
+     "pts": 18,
+     "ap": 39,
+     "escudo": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
     },
     {
      "pos": 12,
@@ -1969,13 +1969,13 @@
     {
      "pos": 13,
      "time": "Bauru Basket",
-     "j": 12,
+     "j": 13,
      "v": 4,
      "e": null,
-     "d": 8,
-     "sg": -43,
-     "pts": 16,
-     "ap": 33,
+     "d": 9,
+     "sg": -54,
+     "pts": 17,
+     "ap": 31,
      "escudo": "escudos/basquete-bauru-basket-91d95a.png"
     },
     {
@@ -2005,13 +2005,13 @@
     {
      "pos": 16,
      "time": "Basket Osasco",
-     "j": 12,
+     "j": 13,
      "v": 3,
      "e": null,
-     "d": 9,
-     "sg": -108,
-     "pts": 15,
-     "ap": 25,
+     "d": 10,
+     "sg": -123,
+     "pts": 16,
+     "ap": 23,
      "escudo": "escudos/basquete-basket-osasco-449453.png"
     },
     {
@@ -2046,7 +2046,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 16/12/2026 (site da CBV)",
+   "atualizado": "em 17/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,
@@ -2082,6 +2082,17 @@
     },
     {
      "pos": 4,
+     "time": "Osasco São Cristóvão Saúde",
+     "j": 10,
+     "v": 7,
+     "e": null,
+     "d": 3,
+     "sg": null,
+     "pts": 21,
+     "escudo": "escudos/volei-osasco-sao-cristovao-saude-cdfbcf.png"
+    },
+    {
+     "pos": 5,
      "time": "Dentil Praia Clube",
      "j": 10,
      "v": 7,
@@ -2090,17 +2101,6 @@
      "sg": null,
      "pts": 20,
      "escudo": "escudos/volei-dentil-praia-clube-6702d5.png"
-    },
-    {
-     "pos": 5,
-     "time": "Osasco São Cristóvão Saúde",
-     "j": 9,
-     "v": 6,
-     "e": null,
-     "d": 3,
-     "sg": null,
-     "pts": 18,
-     "escudo": "escudos/volei-osasco-sao-cristovao-saude-cdfbcf.png"
     },
     {
      "pos": 6,
@@ -2127,10 +2127,10 @@
     {
      "pos": 8,
      "time": "Brusque Vôlei",
-     "j": 8,
+     "j": 9,
      "v": 3,
      "e": null,
-     "d": 5,
+     "d": 6,
      "sg": null,
      "pts": 11,
      "escudo": "escudos/volei-brusque-volei-ceea88.png"
