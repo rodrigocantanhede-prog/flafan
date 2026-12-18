@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T09:39:05.844Z",
+ "atualizadoEm": "2026-12-18T02:26:53.092Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -1886,25 +1886,25 @@
     {
      "pos": 6,
      "time": "Corinthians",
-     "j": 12,
-     "v": 8,
+     "j": 13,
+     "v": 9,
      "e": null,
      "d": 4,
-     "sg": 41,
-     "pts": 20,
-     "ap": 67,
+     "sg": 52,
+     "pts": 22,
+     "ap": 69,
      "escudo": "escudos/basquete-corinthians-c187b9.png"
     },
     {
      "pos": 7,
      "time": "Flamengo",
-     "j": 12,
-     "v": 7,
+     "j": 13,
+     "v": 8,
      "e": null,
      "d": 5,
-     "sg": 64,
-     "pts": 19,
-     "ap": 58
+     "sg": 82,
+     "pts": 21,
+     "ap": 62
     },
     {
      "pos": 8,
@@ -1921,29 +1921,17 @@
     {
      "pos": 9,
      "time": "Ceisc/União Corinthians",
-     "j": 13,
-     "v": 6,
+     "j": 14,
+     "v": 7,
      "e": null,
      "d": 7,
-     "sg": -12,
-     "pts": 19,
-     "ap": 46,
+     "sg": -4,
+     "pts": 21,
+     "ap": 50,
      "escudo": "escudos/basquete-ceisc-uniao-corinthians-bce2f9.png"
     },
     {
      "pos": 10,
-     "time": "Botafogo",
-     "j": 12,
-     "v": 5,
-     "e": null,
-     "d": 7,
-     "sg": -73,
-     "pts": 17,
-     "ap": 42,
-     "escudo": "escudos/basquete-botafogo-a485c5.png"
-    },
-    {
-     "pos": 11,
      "time": "Itatiaiuçu Cruzeiro Basquete",
      "j": 13,
      "v": 5,
@@ -1955,15 +1943,27 @@
      "escudo": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
     },
     {
-     "pos": 12,
-     "time": "Paulistano",
-     "j": 12,
-     "v": 4,
+     "pos": 11,
+     "time": "Botafogo",
+     "j": 13,
+     "v": 5,
      "e": null,
      "d": 8,
-     "sg": -40,
-     "pts": 16,
-     "ap": 33,
+     "sg": -84,
+     "pts": 18,
+     "ap": 39,
+     "escudo": "escudos/basquete-botafogo-a485c5.png"
+    },
+    {
+     "pos": 12,
+     "time": "Paulistano",
+     "j": 13,
+     "v": 4,
+     "e": null,
+     "d": 9,
+     "sg": -58,
+     "pts": 17,
+     "ap": 31,
      "escudo": "escudos/basquete-paulistano-d2670e.png"
     },
     {
@@ -1981,13 +1981,13 @@
     {
      "pos": 14,
      "time": "São José Basketball",
-     "j": 13,
+     "j": 14,
      "v": 4,
      "e": null,
-     "d": 9,
-     "sg": -92,
-     "pts": 17,
-     "ap": 31,
+     "d": 10,
+     "sg": -100,
+     "pts": 18,
+     "ap": 29,
      "escudo": "escudos/basquete-sao-jose-basketball-89ff28.png"
     },
     {
