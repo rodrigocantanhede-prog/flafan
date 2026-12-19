@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T22:15:09.667Z",
+ "atualizadoEm": "2026-12-19T23:37:39.895Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -2051,12 +2051,12 @@
     {
      "pos": 1,
      "time": "Sesc RJ Flamengo",
-     "j": 10,
-     "v": 10,
+     "j": 11,
+     "v": 11,
      "e": null,
      "d": 0,
      "sg": null,
-     "pts": 30
+     "pts": 33
     },
     {
      "pos": 2,
@@ -2127,10 +2127,10 @@
     {
      "pos": 8,
      "time": "Brusque Vôlei",
-     "j": 9,
+     "j": 10,
      "v": 3,
      "e": null,
-     "d": 6,
+     "d": 7,
      "sg": null,
      "pts": 11,
      "escudo": "escudos/volei-brusque-volei-ceea88.png"
