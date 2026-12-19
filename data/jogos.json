@@ -1,11 +1,10 @@
 {
- "atualizadoEm": "2026-12-18T18:02:21.012Z",
+ "atualizadoEm": "2026-12-19T00:37:53.105Z",
  "exemplo": false,
  "avisos": [
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura.",
-  "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
+  "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
  "jogos": [
@@ -3592,7 +3591,7 @@
    "semHora": false,
    "observacao": "Jogo em quadra neutra, em Medellín",
    "fonteInfo": "Site do Flamengo; LNB; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png"
   },
   {
    "id": "cbf-835473",
@@ -3780,8 +3779,7 @@
    "campeonatoCbf": "campeonato-brasileiro/serie-a",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-athletico-paranaense/832231",
    "tabela": "Brasileirão Série A",
-   "escudoAdv": "escudos/futebol-athletico-pr-59ce02.webp",
-   "cartao": "j/cbf-832231/"
+   "escudoAdv": "escudos/futebol-athletico-pr-59ce02.webp"
   },
   {
    "id": "lnb-27181",
@@ -4209,7 +4207,7 @@
    "semHora": false,
    "observacao": "Flamengo 3º lugar da Liga Sul-Americana",
    "fonteInfo": "Site do Flamengo; Lance",
-   "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
+   "escudoAdv": "escudos/basquete-brasilia-e22d40.png",
    "cartao": "j/m-809004b96a/"
   },
   {
@@ -4871,7 +4869,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-paulistano-d2670e.png"
+   "escudoAdv": "escudos/basquete-paulistano-d2670e.png",
+   "cartao": "j/lnb-27445/"
   },
   {
    "id": "cbv-2601613",
@@ -4891,7 +4890,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-dentil-praia-clube-6702d5.png"
+   "escudoAdv": "escudos/volei-dentil-praia-clube-6702d5.png",
+   "cartao": "j/cbv-2601613/"
   },
   {
    "id": "cbv-2601618",
