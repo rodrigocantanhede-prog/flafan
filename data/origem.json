@@ -1,12 +1,12 @@
 {
- "atualizadoEm": "2026-12-20T22:30:47.355Z",
- "de": "2026-12-13",
- "ate": "2026-12-20",
+ "atualizadoEm": "2026-12-21T02:15:21.295Z",
+ "de": "2026-12-14",
+ "ate": "2026-12-21",
  "origem": [
   {
    "nome": "(direto, app instalado ou WhatsApp)",
-   "paginas": 40,
-   "visitas": 40
+   "paginas": 30,
+   "visitas": 30
   },
   {
    "nome": "rubronegroplus.com",
@@ -21,21 +21,21 @@
  ],
  "aparelho": [
   {
-   "nome": "desktop",
-   "paginas": 22,
-   "visitas": 22
+   "nome": "mobile",
+   "paginas": 20,
+   "visitas": 18
   },
   {
-   "nome": "mobile",
-   "paginas": 21,
-   "visitas": 19
+   "nome": "desktop",
+   "paginas": 13,
+   "visitas": 13
   }
  ],
  "pais": [
   {
    "nome": "BR",
-   "paginas": 21,
-   "visitas": 19
+   "paginas": 20,
+   "visitas": 18
   },
   {
    "nome": "US",
@@ -44,15 +44,15 @@
   },
   {
    "nome": "CN",
-   "paginas": 10,
-   "visitas": 10
+   "paginas": 1,
+   "visitas": 1
   }
  ],
  "pagina": [
   {
    "nome": "/",
-   "paginas": 43,
-   "visitas": 41
+   "paginas": 33,
+   "visitas": 31
   }
  ]
 }
