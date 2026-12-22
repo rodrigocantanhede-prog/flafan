@@ -1,4 +1,96 @@
 {
- "atualizadoEm": "2026-12-21T19:07:10.481Z",
- "porDia": []
+ "atualizadoEm": "2026-12-22T01:32:38.786Z",
+ "porDia": [
+  {
+   "dia": "2026-12-15",
+   "medicoes": 3,
+   "clsGood": 0,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 1,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 3,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-16",
+   "medicoes": 2,
+   "clsGood": 0,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 0,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 2,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-17",
+   "medicoes": 6,
+   "clsGood": 1,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 3,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 2,
+   "lcpNeedsImprovement": 3,
+   "lcpPoor": 1
+  },
+  {
+   "dia": "2026-12-18",
+   "medicoes": 1,
+   "clsGood": 0,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 1,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 1,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-19",
+   "medicoes": 5,
+   "clsGood": 1,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 1,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 4,
+   "lcpNeedsImprovement": 1,
+   "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-20",
+   "medicoes": 1,
+   "clsGood": 0,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 1,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 1,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
+  },
+  {
+   "dia": "2026-12-21",
+   "medicoes": 2,
+   "clsGood": 1,
+   "clsNeedsImprovement": 0,
+   "clsPoor": 0,
+   "inpGood": 0,
+   "inpNeedsImprovement": 0,
+   "inpPoor": 0,
+   "lcpGood": 2,
+   "lcpNeedsImprovement": 0,
+   "lcpPoor": 0
+  }
+ ]
 }
