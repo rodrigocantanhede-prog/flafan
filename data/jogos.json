@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-22T22:05:13.636Z",
+ "atualizadoEm": "2026-12-23T02:30:30.002Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -4927,7 +4927,8 @@
    "fonteInfo": "CBV",
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-   "escudoAdv": "escudos/volei-brusque-181b0a.webp"
+   "escudoAdv": "escudos/volei-brusque-181b0a.webp",
+   "cartao": "j/cbv-2601618/"
   },
   {
    "id": "lnb-27465",
