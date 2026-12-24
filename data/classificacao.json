@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23T17:28:30.187Z",
+ "atualizadoEm": "2026-12-24T03:24:05.787Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -7,7 +7,7 @@
    "modalidade": "futebol-masculino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 23/12/2026 (site da CBF, 2026)",
+   "atualizado": "em 24/12/2026 (site da CBF, 2026)",
    "linhas": [
     {
      "pos": 1,
@@ -435,7 +435,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 23/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 24/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -863,7 +863,7 @@
    "modalidade": "base",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 23/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 24/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1291,7 +1291,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 23/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
+   "atualizado": "em 24/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo A",
    "linhas": [
     {
      "pos": 1,
@@ -1677,7 +1677,7 @@
    "modalidade": "futebol-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBF",
-   "atualizado": "em 23/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
+   "atualizado": "em 24/12/2026 (site da CBF, 2026) — 1ª Fase · Grupo B",
    "linhas": [
     {
      "pos": 1,
@@ -1821,30 +1821,30 @@
    "modalidade": "basquete",
    "fonte": "automatica",
    "fonteInfo": "LNB",
-   "atualizado": "em 23/12/2026 (site da LNB)",
+   "atualizado": "em 24/12/2026 (site da LNB)",
    "linhas": [
     {
      "pos": 1,
      "time": "Minas Storm",
-     "j": 14,
-     "v": 13,
+     "j": 15,
+     "v": 14,
      "e": null,
      "d": 1,
-     "sg": 257,
-     "pts": 27,
+     "sg": 269,
+     "pts": 29,
      "ap": 93,
      "escudo": "escudos/basquete-minas-storm-438d6e.png"
     },
     {
      "pos": 2,
      "time": "Mogi Basquete",
-     "j": 14,
-     "v": 12,
+     "j": 15,
+     "v": 13,
      "e": null,
      "d": 2,
-     "sg": 180,
-     "pts": 26,
-     "ap": 86,
+     "sg": 205,
+     "pts": 28,
+     "ap": 87,
      "escudo": "escudos/basquete-mogi-basquete-daf842.png"
     },
     {
@@ -1862,84 +1862,84 @@
     {
      "pos": 4,
      "time": "Sesi Franca",
-     "j": 14,
-     "v": 11,
+     "j": 15,
+     "v": 12,
      "e": null,
      "d": 3,
-     "sg": 186,
-     "pts": 25,
-     "ap": 79,
+     "sg": 193,
+     "pts": 27,
+     "ap": 80,
      "escudo": "escudos/basquete-sesi-franca-c08c49.png"
     },
     {
      "pos": 5,
      "time": "Pinheiros",
-     "j": 14,
+     "j": 15,
      "v": 11,
      "e": null,
-     "d": 3,
-     "sg": 102,
-     "pts": 25,
-     "ap": 79,
+     "d": 4,
+     "sg": 81,
+     "pts": 26,
+     "ap": 73,
      "escudo": "escudos/basquete-pinheiros-bfe7cc.png"
     },
     {
      "pos": 6,
-     "time": "Corinthians",
-     "j": 14,
-     "v": 9,
+     "time": "Flamengo",
+     "j": 15,
+     "v": 10,
      "e": null,
      "d": 5,
-     "sg": 39,
-     "pts": 23,
-     "ap": 64,
-     "escudo": "escudos/basquete-corinthians-c187b9.png"
+     "sg": 120,
+     "pts": 25,
+     "ap": 67
     },
     {
      "pos": 7,
-     "time": "Flamengo",
-     "j": 14,
+     "time": "Corinthians",
+     "j": 15,
      "v": 9,
      "e": null,
-     "d": 5,
-     "sg": 99,
-     "pts": 23,
-     "ap": 64
+     "d": 6,
+     "sg": 27,
+     "pts": 24,
+     "ap": 60,
+     "escudo": "escudos/basquete-corinthians-c187b9.png"
     },
     {
      "pos": 8,
      "time": "Ceisc/União Corinthians",
-     "j": 14,
+     "j": 15,
      "v": 7,
      "e": null,
-     "d": 7,
-     "sg": -4,
-     "pts": 21,
-     "ap": 50,
+     "d": 8,
+     "sg": -29,
+     "pts": 22,
+     "ap": 47,
      "escudo": "escudos/basquete-ceisc-uniao-corinthians-bce2f9.png"
     },
     {
      "pos": 9,
      "time": "CAIXA/Brasília Basquete",
-     "j": 14,
+     "j": 15,
      "v": 7,
      "e": null,
-     "d": 7,
-     "sg": 19,
-     "pts": 21,
-     "ap": 50,
+     "d": 8,
+     "sg": 12,
+     "pts": 22,
+     "ap": 47,
      "escudo": "escudos/basquete-caixa-brasilia-basquete-e22d40.png"
     },
     {
      "pos": 10,
      "time": "Itatiaiuçu Cruzeiro Basquete",
-     "j": 14,
+     "j": 15,
      "v": 6,
      "e": null,
-     "d": 8,
-     "sg": -15,
-     "pts": 20,
-     "ap": 43,
+     "d": 9,
+     "sg": -25,
+     "pts": 21,
+     "ap": 40,
      "escudo": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
     },
     {
@@ -1957,25 +1957,25 @@
     {
      "pos": 12,
      "time": "Botafogo",
-     "j": 14,
-     "v": 5,
+     "j": 15,
+     "v": 6,
      "e": null,
      "d": 9,
-     "sg": -89,
-     "pts": 19,
-     "ap": 36,
+     "sg": -82,
+     "pts": 21,
+     "ap": 40,
      "escudo": "escudos/basquete-botafogo-a485c5.png"
     },
     {
      "pos": 13,
      "time": "Paulistano",
-     "j": 14,
-     "v": 4,
+     "j": 15,
+     "v": 5,
      "e": null,
      "d": 10,
-     "sg": -78,
-     "pts": 18,
-     "ap": 29,
+     "sg": -68,
+     "pts": 20,
+     "ap": 33,
      "escudo": "escudos/basquete-paulistano-d2670e.png"
     },
     {
@@ -2017,13 +2017,13 @@
     {
      "pos": 17,
      "time": "Basket Osasco",
-     "j": 14,
+     "j": 15,
      "v": 3,
      "e": null,
-     "d": 11,
-     "sg": -140,
-     "pts": 17,
-     "ap": 21,
+     "d": 12,
+     "sg": -147,
+     "pts": 18,
+     "ap": 20,
      "escudo": "escudos/basquete-basket-osasco-449453.png"
     },
     {
@@ -2046,7 +2046,7 @@
    "modalidade": "volei-feminino",
    "fonte": "automatica",
    "fonteInfo": "CBV",
-   "atualizado": "em 23/12/2026 (site da CBV)",
+   "atualizado": "em 24/12/2026 (site da CBV)",
    "linhas": [
     {
      "pos": 1,

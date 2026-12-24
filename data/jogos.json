@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23T17:28:30.187Z",
+ "atualizadoEm": "2026-12-24T03:24:05.787Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -3919,8 +3919,7 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "ingresso": "https://www.guicheweb.com.br/sesc-rj-flamengo-x-osasco_56786",
-   "escudoAdv": "escudos/volei-osasco-83684f.png",
-   "cartao": "j/cbv-2585035/"
+   "escudoAdv": "escudos/volei-osasco-83684f.png"
   },
   {
    "id": "ferj-6545",
