@@ -3942,8 +3942,7 @@
    "link": "https://www.fferj.com.br/partidas/6545",
    "categoria": "Sub-17",
    "observacao": "Eliminado na semifinal (3 x 9 no agregado)",
-   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
-   "cartao": "j/ferj-6545/"
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "ferj-6521",
@@ -3965,8 +3964,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6521",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
-   "cartao": "j/ferj-6521/"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
    "id": "ferj-6588",
