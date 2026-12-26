@@ -1,12 +1,12 @@
 {
- "atualizadoEm": "2026-12-25T19:56:23.817Z",
- "de": "2026-12-18",
- "ate": "2026-12-25",
+ "atualizadoEm": "2026-12-26T00:10:08.835Z",
+ "de": "2026-12-19",
+ "ate": "2026-12-26",
  "origem": [
   {
    "nome": "(direto, app instalado ou WhatsApp)",
-   "paginas": 35,
-   "visitas": 35
+   "paginas": 33,
+   "visitas": 33
   }
  ],
  "aparelho": [
@@ -17,15 +17,15 @@
   },
   {
    "nome": "mobile",
-   "paginas": 15,
-   "visitas": 15
+   "paginas": 13,
+   "visitas": 13
   }
  ],
  "pais": [
   {
    "nome": "BR",
-   "paginas": 15,
-   "visitas": 15
+   "paginas": 13,
+   "visitas": 13
   },
   {
    "nome": "US",
@@ -46,8 +46,8 @@
  "pagina": [
   {
    "nome": "/",
-   "paginas": 35,
-   "visitas": 35
+   "paginas": 33,
+   "visitas": 33
   }
  ]
 }
