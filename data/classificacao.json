@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T21:29:34.505Z",
+ "atualizadoEm": "2026-12-27T22:47:33.176Z",
  "escudoFlamengo": "escudos/flamengo.png",
  "campeonatos": [
   {
@@ -1825,27 +1825,27 @@
    "linhas": [
     {
      "pos": 1,
-     "time": "Minas Storm",
-     "j": 15,
+     "time": "Mogi Basquete",
+     "j": 16,
      "v": 14,
      "e": null,
-     "d": 1,
-     "sg": 269,
-     "pts": 29,
-     "ap": 93,
-     "escudo": "escudos/basquete-minas-storm-438d6e.png"
+     "d": 2,
+     "sg": 224,
+     "pts": 30,
+     "ap": 88,
+     "escudo": "escudos/basquete-mogi-basquete-daf842.png"
     },
     {
      "pos": 2,
-     "time": "Mogi Basquete",
-     "j": 15,
-     "v": 13,
+     "time": "Minas Storm",
+     "j": 16,
+     "v": 14,
      "e": null,
      "d": 2,
-     "sg": 205,
-     "pts": 28,
-     "ap": 87,
-     "escudo": "escudos/basquete-mogi-basquete-daf842.png"
+     "sg": 260,
+     "pts": 30,
+     "ap": 88,
+     "escudo": "escudos/basquete-minas-storm-438d6e.png"
     },
     {
      "pos": 3,
@@ -1873,6 +1873,17 @@
     },
     {
      "pos": 5,
+     "time": "Flamengo",
+     "j": 16,
+     "v": 11,
+     "e": null,
+     "d": 5,
+     "sg": 129,
+     "pts": 27,
+     "ap": 69
+    },
+    {
+     "pos": 6,
      "time": "Pinheiros",
      "j": 16,
      "v": 11,
@@ -1882,17 +1893,6 @@
      "pts": 27,
      "ap": 69,
      "escudo": "escudos/basquete-pinheiros-bfe7cc.png"
-    },
-    {
-     "pos": 6,
-     "time": "Flamengo",
-     "j": 15,
-     "v": 10,
-     "e": null,
-     "d": 5,
-     "sg": 120,
-     "pts": 25,
-     "ap": 67
     },
     {
      "pos": 7,
@@ -1993,13 +1993,13 @@
     {
      "pos": 15,
      "time": "Pato Basquete",
-     "j": 15,
+     "j": 16,
      "v": 4,
      "e": null,
-     "d": 11,
-     "sg": -121,
-     "pts": 19,
-     "ap": 27,
+     "d": 12,
+     "sg": -140,
+     "pts": 20,
+     "ap": 25,
      "escudo": "escudos/basquete-pato-basquete-d43cc6.png"
     },
     {

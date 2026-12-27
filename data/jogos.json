@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T21:29:34.505Z",
+ "atualizadoEm": "2026-12-27T22:47:33.176Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -4452,8 +4452,11 @@
     "Xsports",
     "Flamengo TV"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 77,
+    "adversario": 68
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
@@ -4943,7 +4946,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-sao-jose-basketball-89ff28.png"
+   "escudoAdv": "escudos/basquete-sao-jose-basketball-89ff28.png",
+   "cartao": "j/lnb-27465/"
   },
   {
    "id": "lnb-27469",
