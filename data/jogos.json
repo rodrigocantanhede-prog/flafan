@@ -1,8 +1,9 @@
 {
- "atualizadoEm": "2026-12-29T03:11:53.601Z",
+ "atualizadoEm": "2026-12-29T20:51:45.482Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
+  "CBF (Supercopa do Brasil 2026, jogos): The operation was aborted due to timeout",
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
   "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
@@ -6370,8 +6371,7 @@
    "campeonatoCbf": "campeonato-brasileiro/serie-a",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-flamengo/832258",
    "tabela": "Brasileirão Série A",
-   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png",
-   "cartao": "j/cbf-832258/"
+   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png"
   },
   {
    "id": "ferj-6589",

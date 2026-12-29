@@ -1,12 +1,17 @@
 {
- "atualizadoEm": "2026-12-29T12:43:08.140Z",
+ "atualizadoEm": "2026-12-29T20:51:48.983Z",
  "de": "2026-12-22",
  "ate": "2026-12-29",
  "origem": [
   {
    "nome": "(direto, app instalado ou WhatsApp)",
-   "paginas": 43,
-   "visitas": 43
+   "paginas": 45,
+   "visitas": 45
+  },
+  {
+   "nome": "rubronegroplus.com",
+   "paginas": 1,
+   "visitas": 0
   },
   {
    "nome": "aimanhunt.online",
@@ -17,25 +22,25 @@
  "aparelho": [
   {
    "nome": "desktop",
-   "paginas": 29,
-   "visitas": 29
+   "paginas": 30,
+   "visitas": 30
   },
   {
    "nome": "mobile",
-   "paginas": 15,
-   "visitas": 15
+   "paginas": 17,
+   "visitas": 16
   }
  ],
  "pais": [
   {
    "nome": "BR",
-   "paginas": 16,
-   "visitas": 16
+   "paginas": 18,
+   "visitas": 17
   },
   {
    "nome": "CN",
-   "paginas": 16,
-   "visitas": 16
+   "paginas": 17,
+   "visitas": 17
   },
   {
    "nome": "US",
@@ -61,8 +66,8 @@
  "pagina": [
   {
    "nome": "/",
-   "paginas": 44,
-   "visitas": 44
+   "paginas": 47,
+   "visitas": 46
   }
  ]
 }
