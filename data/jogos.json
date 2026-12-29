@@ -1,11 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T09:55:37.503Z",
+ "atualizadoEm": "2026-12-29T03:11:53.601Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
-  "Site da FERJ: nenhum jogo do Flamengo encontrado (formato mudou?) — mantive a última leitura.",
   "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
  ],
  "escudoFlamengo": "escudos/flamengo.png",
@@ -613,6 +612,48 @@
    "escudoAdv": "escudos/futebol-red-bull-bragantino.png"
   },
   {
+   "id": "ferj-3901",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-04-04T09:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 6,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3901",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
+   "id": "ferj-3895",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-04-04T11:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 5,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3895",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
    "id": "cbf-832502",
    "modalidade": "futebol-feminino",
    "adversario": "Litoral Norte F. C.",
@@ -634,6 +675,27 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Feminino Sub-20",
    "escudoAdv": "escudos/futebol-litoral-norte-f-c-f5d431.webp"
+  },
+  {
+   "id": "ferj-3729",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Copa Rio Sub-20",
+   "inicio": "2026-04-05T15:00:00-03:00",
+   "semHora": false,
+   "local": "Nivaldo Pereira",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3729",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "cbf-831980",
@@ -681,6 +743,89 @@
    "escudoAdv": "escudos/futebol-fortaleza.png"
   },
   {
+   "id": "ferj-4100",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cusco",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-04-08T21:30:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4100",
+   "escudoAdv": "escudos/futebol-cusco-3c390f.png"
+  },
+  {
+   "id": "ferj-3962",
+   "modalidade": "base",
+   "adversario": "Bangu",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-04-11T09:00:00-03:00",
+   "semHora": false,
+   "local": "Proletário Guilherme da Silveira Filho (moça Bonita)",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3962",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+  },
+  {
+   "id": "ferj-3994",
+   "modalidade": "base",
+   "adversario": "Bangu",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-04-11T11:00:00-03:00",
+   "semHora": false,
+   "local": "Proletário Guilherme da Silveira Filho (moça Bonita)",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3994",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+  },
+  {
+   "id": "ferj-3713",
+   "modalidade": "futebol-feminino",
+   "adversario": "C e Social e Cultural Heips",
+   "competicao": "Copa Rio Feminino Sub-20",
+   "inicio": "2026-04-11T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3713",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-c-e-social-e-cultural-heips-33b74d.jpg"
+  },
+  {
    "id": "cbf-831990",
    "modalidade": "futebol-masculino",
    "adversario": "Fluminense",
@@ -724,6 +869,90 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-gremio-ba2f40.webp"
+  },
+  {
+   "id": "ferj-4101",
+   "modalidade": "futebol-masculino",
+   "adversario": "Ind. Medellin",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-04-16T21:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4101",
+   "escudoAdv": "escudos/futebol-ind-medellin-1274fe.webp"
+  },
+  {
+   "id": "ferj-4157",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Copa Rio Feminino Sub-20",
+   "inicio": "2026-04-17T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4157",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "ferj-4053",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-04-18T09:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4053",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "ferj-4059",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-04-18T11:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4059",
+   "categoria": "Sub-17",
+   "observacao": "Pênaltis: Flamengo 3 x 2",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "cbf-832000",
@@ -926,6 +1155,68 @@
    "escudoAdv": "escudos/futebol-atletico-mineiro.png"
   },
   {
+   "id": "ferj-4133",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-04-29T13:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4133",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
+  },
+  {
+   "id": "ferj-4127",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-04-29T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4127",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
+  },
+  {
+   "id": "ferj-4102",
+   "modalidade": "futebol-masculino",
+   "adversario": "Estudiantes (ARG)",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-04-29T21:30:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4102",
+   "escudoAdv": "escudos/futebol-estudiantes-arg-07f038.png"
+  },
+  {
    "id": "cbf-832592",
    "modalidade": "base",
    "adversario": "Bahia",
@@ -969,6 +1260,48 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-sub-20/2026/flamengo-x-fluminense/834047",
    "categoria": "Sub-20",
    "tabela": "Brasileiro Feminino Sub-20",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-4223",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Copa Rio Feminino Sub-17",
+   "inicio": "2026-05-01T10:00:00-03:00",
+   "semHora": false,
+   "local": "Nivaldo Pereira",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4223",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "ferj-4213",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-05-02T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4213",
+   "categoria": "Sub-17",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
@@ -1061,6 +1394,28 @@
    "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
   },
   {
+   "id": "ferj-4202",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-05-06T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4202",
+   "categoria": "Sub-15",
+   "observacao": "Pênaltis: Flamengo 4 x 3",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
    "id": "cbf-832604",
    "modalidade": "base",
    "adversario": "Palmeiras",
@@ -1082,6 +1437,47 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-palmeiras-26c301.png"
+  },
+  {
+   "id": "ferj-4326",
+   "modalidade": "futebol-masculino",
+   "adversario": "Ind. Medellin",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-05-07T21:30:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4326",
+   "escudoAdv": "escudos/futebol-ind-medellin-1274fe.webp"
+  },
+  {
+   "id": "ferj-4292",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-05-09T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4292",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
   },
   {
    "id": "cbf-834110",
@@ -1150,6 +1546,27 @@
    "escudoAdv": "escudos/futebol-ferroviaria-6e4c9e.webp"
   },
   {
+   "id": "ferj-4299",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-05-13T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 3
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4299",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
    "id": "cbf-832620",
    "modalidade": "base",
    "adversario": "Botafogo",
@@ -1170,6 +1587,27 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/sub-20/2026/botafogo-x-flamengo/832620",
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
+   "id": "ferj-3793",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "RECOPA AMADORA Sub-17",
+   "inicio": "2026-05-13T21:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Nilton Santos",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/3793",
+   "categoria": "Sub-17",
    "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
   },
   {
@@ -1216,6 +1654,27 @@
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
+   "id": "ferj-4408",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-05-16T13:00:00-03:00",
+   "semHora": false,
+   "local": "Lourival Gomes de Almeida",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4408",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
    "id": "cbf-832623",
    "modalidade": "base",
    "adversario": "Juventude",
@@ -1237,6 +1696,69 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-juventude.png"
+  },
+  {
+   "id": "ferj-4414",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-05-16T15:00:00-03:00",
+   "semHora": false,
+   "local": "Lourival Gomes de Almeida",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4414",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-4354",
+   "modalidade": "base",
+   "adversario": "Serra Macaense",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-05-16T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 6,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4354",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-serra-macaense-6573fb.png"
+  },
+  {
+   "id": "ferj-4225",
+   "modalidade": "futebol-feminino",
+   "adversario": "Pérolas Negras",
+   "competicao": "Copa Rio Feminino Sub-17",
+   "inicio": "2026-05-16T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4225",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-perolas-negras-896eba.png"
   },
   {
    "id": "cbf-832047",
@@ -1284,6 +1806,26 @@
    "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
   },
   {
+   "id": "ferj-5085",
+   "modalidade": "futebol-masculino",
+   "adversario": "Estudiantes (ARG)",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-05-20T20:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5085",
+   "escudoAdv": "escudos/futebol-estudiantes-arg-07f038.png"
+  },
+  {
    "id": "cbf-832634",
    "modalidade": "base",
    "adversario": "Santos FC",
@@ -1307,6 +1849,27 @@
    "escudoAdv": "escudos/futebol-santos-fc-d1894f.webp"
   },
   {
+   "id": "ferj-4363",
+   "modalidade": "base",
+   "adversario": "Portuguesa",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-05-22T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4363",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png"
+  },
+  {
    "id": "cbf-832371",
    "modalidade": "futebol-feminino",
    "adversario": "Internacional",
@@ -1327,6 +1890,48 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a1/2026/internacional-x-flamengo/832371",
    "tabela": "Brasileiro Feminino",
    "escudoAdv": "escudos/futebol-internacional-a7b9ea.webp"
+  },
+  {
+   "id": "ferj-4996",
+   "modalidade": "base",
+   "adversario": "Volta Redonda",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-05-23T13:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4996",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-volta-redonda-c9a18f.png"
+  },
+  {
+   "id": "ferj-4990",
+   "modalidade": "base",
+   "adversario": "Volta Redonda",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-05-23T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 6,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4990",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-volta-redonda-c9a18f.png"
   },
   {
    "id": "cbf-832050",
@@ -1374,6 +1979,27 @@
    "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
   },
   {
+   "id": "ferj-4226",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Copa Rio Feminino Sub-17",
+   "inicio": "2026-05-24T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 3
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4226",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-832647",
    "modalidade": "base",
    "adversario": "América",
@@ -1416,6 +2042,26 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/liga-sanjoanense-x-flamengo/834699",
    "escudoAdv": "escudos/futebol-liga-sanjoanense-ae3cef.webp"
+  },
+  {
+   "id": "ferj-5130",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cusco",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-05-27T21:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5130",
+   "escudoAdv": "escudos/futebol-cusco-3c390f.png"
   },
   {
    "id": "cbf-834363",
@@ -1531,6 +2177,90 @@
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
+   "id": "ferj-4228",
+   "modalidade": "futebol-feminino",
+   "adversario": "Pérolas Negras",
+   "competicao": "Copa Rio Feminino Sub-17",
+   "inicio": "2026-06-04T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4228",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-perolas-negras-896eba.png"
+  },
+  {
+   "id": "ferj-5166",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-06-06T14:45:00-03:00",
+   "semHora": false,
+   "local": "Lourival Gomes de Almeida",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5166",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-5170",
+   "modalidade": "base",
+   "adversario": "Boavista Sport Club",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-06-07T09:00:00-03:00",
+   "semHora": false,
+   "local": "Ct do Boavista",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5170",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-boavista-sport-club-7f1d3a.jpg"
+  },
+  {
+   "id": "ferj-4379",
+   "modalidade": "base",
+   "adversario": "Boavista Sport Club",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-06-07T11:00:00-03:00",
+   "semHora": false,
+   "local": "Ct do Boavista",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4379",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-boavista-sport-club-7f1d3a.jpg"
+  },
+  {
    "id": "cbf-832654",
    "modalidade": "base",
    "adversario": "Athletico Paranaense",
@@ -1577,6 +2307,48 @@
    "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
   },
   {
+   "id": "ferj-5205",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-06-13T11:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5205",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-5213",
+   "modalidade": "base",
+   "adversario": "Paduano",
+   "competicao": "Torneio OPG Sub-20",
+   "inicio": "2026-06-14T14:45:00-03:00",
+   "semHora": false,
+   "local": "Waldo Carneiro Xavier",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5213",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-paduano-351a10.png"
+  },
+  {
    "id": "cbf-834470",
    "modalidade": "base",
    "adversario": "Atlético Mineiro",
@@ -1598,6 +2370,27 @@
    "categoria": "Sub-17",
    "tabela": "Brasileiro Sub-17",
    "escudoAdv": "escudos/futebol-atletico-mineiro.png"
+  },
+  {
+   "id": "ferj-4387",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-06-17T11:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4387",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
   },
   {
    "id": "cbf-832664",
@@ -1623,6 +2416,69 @@
    "escudoAdv": "escudos/futebol-cuiaba-61d705.webp"
   },
   {
+   "id": "ferj-5201",
+   "modalidade": "base",
+   "adversario": "Boavista Sport Club",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-06-18T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5201",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-boavista-sport-club-7f1d3a.jpg"
+  },
+  {
+   "id": "ferj-5262",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-06-20T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5262",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-4397",
+   "modalidade": "base",
+   "adversario": "Campo Grande",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-06-20T14:45:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 5,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4397",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-campo-grande-f6fe6a.png"
+  },
+  {
    "id": "cbf-832676",
    "modalidade": "base",
    "adversario": "São Paulo",
@@ -1644,6 +2500,27 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
+  },
+  {
+   "id": "ferj-5300",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-06-21T09:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5300",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "cbf-834478",
@@ -1669,6 +2546,27 @@
    "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
+   "id": "ferj-4371",
+   "modalidade": "base",
+   "adversario": "Volta Redonda",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-06-24T11:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4371",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-volta-redonda-c9a18f.png"
+  },
+  {
    "id": "cbf-832688",
    "modalidade": "base",
    "adversario": "Corinthians",
@@ -1690,6 +2588,90 @@
    "categoria": "Sub-20",
    "tabela": "Brasileiro Sub-20",
    "escudoAdv": "escudos/futebol-corinthians-3e414a.png"
+  },
+  {
+   "id": "ferj-5302",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Sub-15",
+   "inicio": "2026-06-27T09:00:00-03:00",
+   "semHora": false,
+   "local": "Nivaldo Pereira",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5302",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "ferj-5263",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Sub-17",
+   "inicio": "2026-06-27T11:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5263",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-4402",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-06-28T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/4402",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-5270",
+   "modalidade": "base",
+   "adversario": "Paduano",
+   "competicao": "Torneio OPG Sub-20",
+   "inicio": "2026-06-28T14:45:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5270",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-paduano-351a10.png"
   },
   {
    "id": "cbf-834490",
@@ -1738,6 +2720,68 @@
    "escudoAdv": "escudos/futebol-avai-38f3d1.webp"
   },
   {
+   "id": "ferj-5414",
+   "modalidade": "futebol-masculino",
+   "adversario": "River Plate (arg)",
+   "competicao": "AMISTOSOS INTERNACIONAIS",
+   "inicio": "2026-07-03T17:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5414",
+   "escudoAdv": "escudos/futebol-river-plate-arg-a2ecd0.png"
+  },
+  {
+   "id": "ferj-5366",
+   "modalidade": "base",
+   "adversario": "Bangu",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-07-04T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5366",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+  },
+  {
+   "id": "ferj-5373",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "Torneio OPG Sub-20",
+   "inicio": "2026-07-05T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5373",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
    "id": "cbf-834500",
    "modalidade": "base",
    "adversario": "Vitória",
@@ -1759,6 +2803,88 @@
    "categoria": "Sub-17",
    "tabela": "Brasileiro Sub-17",
    "escudoAdv": "escudos/futebol-vitoria-a96951.png"
+  },
+  {
+   "id": "ferj-5424",
+   "modalidade": "futebol-masculino",
+   "adversario": "Lausanne Sport",
+   "competicao": "AMISTOSOS INTERNACIONAIS",
+   "inicio": "2026-07-08T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5424",
+   "escudoAdv": "escudos/futebol-lausanne-sport-5af035.png"
+  },
+  {
+   "id": "ferj-5377",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "Torneio OPG Sub-20",
+   "inicio": "2026-07-10T18:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Nilton Santos",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5377",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
+   "id": "ferj-5368",
+   "modalidade": "base",
+   "adversario": "Bangu",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-07-11T10:00:00-03:00",
+   "semHora": false,
+   "local": "Proletário Guilherme da Silveira Filho (moça Bonita)",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5368",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+  },
+  {
+   "id": "ferj-5510",
+   "modalidade": "futebol-masculino",
+   "adversario": "Benfica",
+   "competicao": "AMISTOSOS INTERNACIONAIS",
+   "inicio": "2026-07-11T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5510",
+   "escudoAdv": "escudos/futebol-benfica-b4a101.png"
   },
   {
    "id": "cbf-834515",
@@ -1916,6 +3042,27 @@
    "escudoAdv": "escudos/futebol-sao-raimundo-54df2f.webp"
   },
   {
+   "id": "ferj-5519",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-07-29T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5519",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
    "id": "cbf-832096",
    "modalidade": "futebol-masculino",
    "adversario": "Internacional",
@@ -2027,6 +3174,27 @@
    "escudoAdv": "escudos/futebol-fortaleza.png"
   },
   {
+   "id": "ferj-5657",
+   "modalidade": "base",
+   "adversario": "Portuguesa",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-08-08T10:00:00-03:00",
+   "semHora": false,
+   "local": "Luso Brasileiro",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5657",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png"
+  },
+  {
    "id": "cbf-832100",
    "modalidade": "futebol-masculino",
    "adversario": "Vitória",
@@ -2092,6 +3260,110 @@
    "categoria": "Sub-17",
    "tabela": "Brasileiro Sub-17",
    "escudoAdv": "escudos/futebol-corinthians-3e414a.png"
+  },
+  {
+   "id": "ferj-5754",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cruzeiro",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-08-12T21:30:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5754",
+   "escudoAdv": "escudos/futebol-cruzeiro-42d7c7.webp"
+  },
+  {
+   "id": "ferj-5520",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-16",
+   "inicio": "2026-08-13T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5520",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-5762",
+   "modalidade": "futebol-feminino",
+   "adversario": "Pérolas Negras",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-08-15T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha (gávea)",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 5,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5762",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-perolas-negras-896eba.png"
+  },
+  {
+   "id": "ferj-5647",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-08-15T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5647",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
+   "id": "ferj-5652",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Feminino Sub-20",
+   "inicio": "2026-08-16T10:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5652",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
   },
   {
    "id": "cbf-832413",
@@ -2161,6 +3433,68 @@
    "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
   },
   {
+   "id": "ferj-5755",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cruzeiro",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-08-19T21:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5755",
+   "escudoAdv": "escudos/futebol-cruzeiro-42d7c7.webp"
+  },
+  {
+   "id": "ferj-5644",
+   "modalidade": "futebol-feminino",
+   "adversario": "C e Social e Cultural Heips",
+   "competicao": "Carioca Feminino Sub-20",
+   "inicio": "2026-08-22T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ct das Vargens",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 8,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5644",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-c-e-social-e-cultural-heips-33b74d.jpg"
+  },
+  {
+   "id": "ferj-5691",
+   "modalidade": "base",
+   "adversario": "Boavista Sport Club",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-08-22T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5691",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-boavista-sport-club-7f1d3a.jpg"
+  },
+  {
    "id": "cbf-832415",
    "modalidade": "futebol-feminino",
    "adversario": "Atlético Mineiro",
@@ -2205,6 +3539,27 @@
    "escudoAdv": "escudos/futebol-cruzeiro-42d7c7.webp"
   },
   {
+   "id": "ferj-5764",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-08-23T15:00:00-03:00",
+   "semHora": false,
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5764",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-834561",
    "modalidade": "base",
    "adversario": "Atlético Goianiense",
@@ -2228,6 +3583,69 @@
    "escudoAdv": "escudos/futebol-atletico-goianiense-58c2a0.webp"
   },
   {
+   "id": "ferj-5860",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-08-29T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5860",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-5822",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-08-29T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5822",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
+  },
+  {
+   "id": "ferj-5870",
+   "modalidade": "futebol-feminino",
+   "adversario": "Botafogo",
+   "competicao": "Carioca Feminino Sub-20",
+   "inicio": "2026-08-29T15:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Nilton Santos",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 3
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5870",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
    "id": "cbf-835265",
    "modalidade": "futebol-feminino",
    "adversario": "Ferroviária",
@@ -2248,6 +3666,27 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a1/2026/flamengo-x-ferroviaria/835265",
    "tabela": "Brasileiro Feminino",
    "escudoAdv": "escudos/futebol-ferroviaria-6e4c9e.webp"
+  },
+  {
+   "id": "ferj-5877",
+   "modalidade": "futebol-feminino",
+   "adversario": "A.D Cabofriense",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-08-30T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ct das Vargens",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 17,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5877",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-a-d-cabofriense-0f49ab.png"
   },
   {
    "id": "cbf-832130",
@@ -2317,6 +3756,48 @@
    "escudoAdv": "escudos/futebol-mirassol-74dc30.webp"
   },
   {
+   "id": "ferj-5836",
+   "modalidade": "base",
+   "adversario": "Bangu",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-09-04T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ct Saferj",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5836",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-bangu-037a9f.png"
+  },
+  {
+   "id": "ferj-5926",
+   "modalidade": "base",
+   "adversario": "União Central",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-09-05T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 9,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5926",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-uniao-central-0159ef.jpg"
+  },
+  {
    "id": "cbf-834581",
    "modalidade": "base",
    "adversario": "Athletico Paranaense",
@@ -2360,6 +3841,48 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a1/2026/ferroviaria-x-flamengo/835269",
    "tabela": "Brasileiro Feminino",
    "escudoAdv": "escudos/futebol-ferroviaria-6e4c9e.webp"
+  },
+  {
+   "id": "ferj-5887",
+   "modalidade": "futebol-feminino",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Feminino Sub-20",
+   "inicio": "2026-09-06T10:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5887",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-5909",
+   "modalidade": "futebol-feminino",
+   "adversario": "Barcelona",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-09-06T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 9,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5909",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-barcelona-a62102.jpg"
   },
   {
    "id": "cbf-832149",
@@ -2406,6 +3929,28 @@
    "escudoAdv": "escudos/futebol-forte-futebol-club-dd31b0.webp"
   },
   {
+   "id": "ferj-5844",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-09-09T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5844",
+   "categoria": "Sub-16",
+   "observacao": "Pênaltis: Flamengo 4 x 3",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-834594",
    "modalidade": "base",
    "adversario": "Bahia",
@@ -2427,6 +3972,89 @@
    "categoria": "Sub-17",
    "tabela": "Brasileiro Sub-17",
    "escudoAdv": "escudos/futebol-bahia-9eba69.png"
+  },
+  {
+   "id": "ferj-6001",
+   "modalidade": "futebol-masculino",
+   "adversario": "Independiente Del Valle (equ)",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-09-10T21:30:00-03:00",
+   "semHora": false,
+   "local": "--não Informado",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6001",
+   "escudoAdv": "escudos/futebol-independiente-del-valle-equ-919ed8.jpg"
+  },
+  {
+   "id": "ferj-5981",
+   "modalidade": "futebol-feminino",
+   "adversario": "União Central",
+   "competicao": "Carioca Feminino Sub-20",
+   "inicio": "2026-09-12T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ct das Vargens",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 7,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5981",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-uniao-central-0159ef.jpg"
+  },
+  {
+   "id": "ferj-6003",
+   "modalidade": "futebol-feminino",
+   "adversario": "S. E. de Búzios",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-09-12T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 5,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6003",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-s-e-de-buzios-9d5cd6.jpg"
+  },
+  {
+   "id": "ferj-5993",
+   "modalidade": "base",
+   "adversario": "Volta Redonda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-09-12T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 6,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5993",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-volta-redonda-c9a18f.png"
   },
   {
    "id": "cbf-835301",
@@ -2496,6 +4124,89 @@
    "escudoAdv": "escudos/futebol-gremio-ba2f40.webp"
   },
   {
+   "id": "ferj-6002",
+   "modalidade": "futebol-masculino",
+   "adversario": "Independiente Del Valle (equ)",
+   "competicao": "CONMEBOL",
+   "inicio": "2026-09-17T21:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6002",
+   "escudoAdv": "escudos/futebol-independiente-del-valle-equ-919ed8.jpg"
+  },
+  {
+   "id": "ferj-6016",
+   "modalidade": "base",
+   "adversario": "Botafogo",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-09-19T10:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Nilton Santos",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6016",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png"
+  },
+  {
+   "id": "ferj-5928",
+   "modalidade": "base",
+   "adversario": "Aes Cultural Mamao",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-09-19T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 9,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5928",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-aes-cultural-mamao-8967ee.png"
+  },
+  {
+   "id": "ferj-6044",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-09-19T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ct Almirante Heleno",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6044",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-835303",
    "modalidade": "futebol-feminino",
    "adversario": "São Paulo",
@@ -2563,6 +4274,132 @@
    "escudoAdv": "escudos/futebol-red-bull-bragantino.png"
   },
   {
+   "id": "ferj-6020",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-09-25T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6020",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
+   "id": "ferj-5776",
+   "modalidade": "base",
+   "adversario": "America",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-09-26T09:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 8,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5776",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-america-3c948b.webp"
+  },
+  {
+   "id": "ferj-6071",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-09-26T10:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 3
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6071",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-5788",
+   "modalidade": "base",
+   "adversario": "America",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-09-26T11:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5788",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-america-3c948b.webp"
+  },
+  {
+   "id": "ferj-6045",
+   "modalidade": "futebol-feminino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Feminino Sub-17",
+   "inicio": "2026-09-27T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6045",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "ferj-5932",
+   "modalidade": "base",
+   "adversario": "America",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-09-30T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 6,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5932",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-america-3c948b.webp"
+  },
+  {
    "id": "cbf-834621",
    "modalidade": "base",
    "adversario": "América",
@@ -2584,6 +4421,111 @@
    "categoria": "Sub-17",
    "tabela": "Brasileiro Sub-17",
    "escudoAdv": "escudos/futebol-america-3c948b.webp"
+  },
+  {
+   "id": "ferj-6170",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-02T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6170",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-5794",
+   "modalidade": "base",
+   "adversario": "Resende",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-03T13:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5794",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-resende-21e9ad.jpg"
+  },
+  {
+   "id": "ferj-5782",
+   "modalidade": "base",
+   "adversario": "Resende",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-03T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5782",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-resende-21e9ad.jpg"
+  },
+  {
+   "id": "ferj-5939",
+   "modalidade": "base",
+   "adversario": "Rio Barra Futebol Clube Ltda",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-10-06T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 11,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5939",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-rio-barra-futebol-clube-ltda-62cb73.jpg"
+  },
+  {
+   "id": "ferj-6087",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-07T14:00:00-03:00",
+   "semHora": false,
+   "local": "Estadio das Laranjeiras",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6087",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
    "id": "cbf-835414",
@@ -2654,6 +4596,90 @@
    "escudoAdv": "escudos/futebol-santos-7effcf.webp"
   },
   {
+   "id": "ferj-6246",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-10-09T10:00:00-03:00",
+   "semHora": false,
+   "local": "Cfz Recreio",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6246",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
+  },
+  {
+   "id": "ferj-5963",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-10T09:00:00-03:00",
+   "semHora": false,
+   "local": "Ct Nova Iguaçu",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5963",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
+   "id": "ferj-5957",
+   "modalidade": "base",
+   "adversario": "Nova Iguaçu",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-10T11:00:00-03:00",
+   "semHora": false,
+   "local": "Ct Nova Iguaçu",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5957",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-nova-iguacu-d8912b.png"
+  },
+  {
+   "id": "ferj-6249",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-11T10:00:00-03:00",
+   "semHora": false,
+   "local": "Nivaldo Pereira",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 4
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6249",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-832181",
    "modalidade": "futebol-masculino",
    "adversario": "Fluminense",
@@ -2699,6 +4725,27 @@
    "escudoAdv": "escudos/futebol-corinthians-3e414a.png"
   },
   {
+   "id": "ferj-6088",
+   "modalidade": "base",
+   "adversario": "Vasco da Gama",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-14T09:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6088",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
    "id": "cbf-835426",
    "modalidade": "base",
    "adversario": "Criciúma",
@@ -2721,25 +4768,6 @@
    "escudoAdv": "escudos/futebol-criciuma-bb31dc.webp"
   },
   {
-   "id": "m-466661d860",
-   "transmissao": [],
-   "placar": {
-    "flamengo": 0,
-    "adversario": 0
-   },
-   "status": "encerrado",
-   "mandante": false,
-   "local": "La Plata (Argentina)",
-   "competicao": "Libertadores – semifinal (ida)",
-   "fonte": "manual",
-   "modalidade": "futebol-masculino",
-   "adversario": "Estudiantes",
-   "inicio": "2026-10-15T00:00:00-03:00",
-   "semHora": true,
-   "fonteInfo": "ESPN",
-   "escudoAdv": "escudos/futebol-estudiantes.png"
-  },
-  {
    "id": "cbf-835083",
    "modalidade": "futebol-feminino",
    "adversario": "Fluminense",
@@ -2759,6 +4787,89 @@
    "campeonatoCbf": "copa-do-brasil/feminino",
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/feminino/2026/flamengo-x-fluminense/835083",
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-6288",
+   "modalidade": "futebol-masculino",
+   "adversario": "Estudiantes",
+   "competicao": "Libertadores – semifinal (ida)",
+   "inicio": "2026-10-15T21:30:00-03:00",
+   "semHora": false,
+   "local": "La Plata (Argentina)",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6288",
+   "escudoAdv": "escudos/futebol-estudiantes.png"
+  },
+  {
+   "id": "ferj-5969",
+   "modalidade": "base",
+   "adversario": "Petrópolis Gonçalense",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-17T13:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/5969",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-petropolis-goncalense-5ef131.jpg"
+  },
+  {
+   "id": "ferj-6271",
+   "modalidade": "base",
+   "adversario": "Maricá Futebol Clube Ltda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-17T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6271",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-marica-futebol-clube-ltda-9eec96.jpg"
+  },
+  {
+   "id": "ferj-6059",
+   "modalidade": "base",
+   "adversario": "Petrópolis Gonçalense",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-17T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6059",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-petropolis-goncalense-5ef131.jpg"
   },
   {
    "id": "lnb-27113",
@@ -2874,24 +4985,46 @@
    "escudoAdv": "escudos/futebol-criciuma-bb31dc.webp"
   },
   {
-   "id": "m-74f2c5670f",
+   "id": "ferj-6077",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-21T09:00:00-03:00",
+   "semHora": false,
+   "local": "Estadio Aniceto Moscoso",
+   "mandante": false,
    "transmissao": [],
    "placar": {
-    "flamengo": 0,
+    "flamengo": 6,
     "adversario": 0
    },
    "status": "encerrado",
-   "mandante": true,
-   "local": "Maracanã, Rio de Janeiro",
-   "competicao": "Libertadores – semifinal (volta)",
-   "fonte": "manual",
-   "modalidade": "futebol-masculino",
-   "adversario": "Estudiantes",
-   "inicio": "2026-10-22T00:00:00-03:00",
-   "semHora": true,
-   "observacao": "Eliminado nos pênaltis (2 x 3)",
-   "fonteInfo": "Lance",
-   "escudoAdv": "escudos/futebol-estudiantes.png"
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6077",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
+  },
+  {
+   "id": "ferj-6065",
+   "modalidade": "base",
+   "adversario": "Madureira",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-21T11:00:00-03:00",
+   "semHora": false,
+   "local": "Estadio Aniceto Moscoso",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 2
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6065",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png"
   },
   {
    "id": "cbf-835088",
@@ -2916,6 +5049,27 @@
    "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
+   "id": "ferj-6315",
+   "modalidade": "futebol-masculino",
+   "adversario": "Estudiantes",
+   "competicao": "Libertadores – semifinal (volta)",
+   "inicio": "2026-10-22T21:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã, Rio de Janeiro",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 0,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6315",
+   "observacao": "Eliminado nos pênaltis (2 x 3)",
+   "escudoAdv": "escudos/futebol-estudiantes.png"
+  },
+  {
    "id": "cbv-2585004",
    "modalidade": "volei-feminino",
    "adversario": "Brasília",
@@ -2937,6 +5091,48 @@
    "tabela": "Superliga Feminina",
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "escudoAdv": "escudos/volei-brasilia-volei-brb-923451.png"
+  },
+  {
+   "id": "ferj-6378",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-24T11:00:00-03:00",
+   "semHora": false,
+   "local": "Lourival Gomes de Almeida",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6378",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-6373",
+   "modalidade": "base",
+   "adversario": "Petrópolis Gonçalense",
+   "competicao": "Guilherme Embry Sub-16",
+   "inicio": "2026-10-24T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6373",
+   "categoria": "Sub-16",
+   "escudoAdv": "escudos/futebol-petropolis-goncalense-5ef131.jpg"
   },
   {
    "id": "cbf-832201",
@@ -2983,6 +5179,68 @@
    "escudoAdv": "escudos/futebol-operario-1e7a94.webp"
   },
   {
+   "id": "ferj-6174",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-28T13:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6174",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-6422",
+   "modalidade": "futebol-feminino",
+   "adversario": "AE Araruama",
+   "competicao": "Carioca Feminino",
+   "inicio": "2026-10-28T15:00:00-03:00",
+   "semHora": false,
+   "local": "José Bastos Padilha",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 7,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6422",
+   "escudoAdv": "escudos/futebol-ae-araruama-95ce42.jpg"
+  },
+  {
+   "id": "ferj-6083",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Copa Rio Sub-15",
+   "inicio": "2026-10-28T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 4,
+    "adversario": 0
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6083",
+   "categoria": "Sub-15",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
    "id": "cbf-832212",
    "modalidade": "futebol-masculino",
    "adversario": "Vasco",
@@ -3003,6 +5261,45 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vasco-da-gama-saf-x-flamengo/832212",
    "tabela": "Brasileirão Série A",
    "escudoAdv": "escudos/futebol-vasco-5dbf77.webp"
+  },
+  {
+   "id": "ferj-6424",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-30T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6424",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
+  },
+  {
+   "id": "ferj-6382",
+   "modalidade": "base",
+   "adversario": "Sampaio Corrêa F.E Ltda",
+   "competicao": "Carioca Sub-20",
+   "inicio": "2026-10-30T15:00:00-03:00",
+   "semHora": false,
+   "local": "Ninho do Urubu",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 1,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6382",
+   "categoria": "Sub-20",
+   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
   },
   {
    "id": "lnb-27142",
@@ -3026,6 +5323,47 @@
    "fonteInfo": "LNB",
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-caxias-do-sul-basquete-fa3743.png"
+  },
+  {
+   "id": "ferj-6180",
+   "modalidade": "base",
+   "adversario": "Fluminense",
+   "competicao": "Copa Rio Sub-17",
+   "inicio": "2026-10-31T10:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Marcelo Vieira",
+   "mandante": false,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 3,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6180",
+   "categoria": "Sub-17",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "ferj-6446",
+   "modalidade": "futebol-feminino",
+   "adversario": "C e Social e Cultural Heips",
+   "competicao": "Carioca Feminino",
+   "inicio": "2026-10-31T15:00:00-03:00",
+   "semHora": false,
+   "local": "João Saldanha - RJ",
+   "mandante": true,
+   "transmissao": [],
+   "placar": {
+    "flamengo": 2,
+    "adversario": 1
+   },
+   "status": "encerrado",
+   "fonte": "automatica",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6446",
+   "escudoAdv": "escudos/futebol-c-e-social-e-cultural-heips-33b74d.jpg"
   },
   {
    "id": "cbv-2585010",
@@ -3057,7 +5395,7 @@
    "competicao": "Guilherme Embry Sub-16",
    "inicio": "2026-11-01T10:00:00-03:00",
    "semHora": false,
-   "local": "Estádio Olímpico Nilton Santos Anexo",
+   "local": "Estádio Nilton Santos",
    "mandante": false,
    "transmissao": [],
    "placar": {
@@ -3386,7 +5724,7 @@
    "competicao": "Copa Rio Sub-15",
    "inicio": "2026-11-11T09:00:00-03:00",
    "semHora": false,
-   "local": "Estádio Olímpico Nilton Santos Anexo",
+   "local": "Estádio Nilton Santos",
    "mandante": false,
    "transmissao": [],
    "placar": {
@@ -3407,7 +5745,7 @@
    "competicao": "Copa Rio Sub-17",
    "inicio": "2026-11-11T11:00:00-03:00",
    "semHora": false,
-   "local": "Estádio Olímpico Nilton Santos Anexo",
+   "local": "Estádio Nilton Santos",
    "mandante": false,
    "transmissao": [],
    "placar": {
@@ -3703,7 +6041,7 @@
    "competicao": "Copa Rio Sub-15 – semifinal (ida)",
    "inicio": "2026-11-18T10:00:00-03:00",
    "semHora": false,
-   "local": "Estádio Olímpico Nilton Santos Anexo",
+   "local": "Estádio Nilton Santos",
    "mandante": false,
    "transmissao": [],
    "placar": {
@@ -4524,6 +6862,27 @@
    "cartao": "j/lnb-27328/"
   },
   {
+   "id": "ferj-6607",
+   "modalidade": "futebol-masculino",
+   "adversario": "Boavista",
+   "competicao": "Carioca",
+   "inicio": "2027-01-14T21:30:00-03:00",
+   "semHora": false,
+   "local": "Mangueirão, Belém (PA)",
+   "mandante": true,
+   "transmissao": [
+    "SporTV",
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6607",
+   "escudoAdv": "escudos/futebol-boavista-7f1d3a.jpg",
+   "cartao": "j/ferj-6607/"
+  },
+  {
    "id": "cbv-2601563",
    "modalidade": "volei-feminino",
    "adversario": "Brasília",
@@ -4543,6 +6902,29 @@
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "escudoAdv": "escudos/volei-brasilia-volei-brb-923451.png",
    "cartao": "j/cbv-2601563/"
+  },
+  {
+   "id": "ferj-6612",
+   "modalidade": "futebol-masculino",
+   "adversario": "Portuguesa",
+   "competicao": "Carioca",
+   "inicio": "2027-01-17T18:00:00-03:00",
+   "semHora": false,
+   "local": "Arena da Amazônia, Manaus (AM)",
+   "mandante": false,
+   "transmissao": [
+    "Globo",
+    "ge TV",
+    "SporTV",
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6612",
+   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png",
+   "cartao": "j/ferj-6612/"
   },
   {
    "id": "lnb-27336",
@@ -4602,6 +6984,92 @@
    "cartao": "j/lnb-27344/"
   },
   {
+   "id": "ferj-6639",
+   "modalidade": "futebol-masculino",
+   "adversario": "Americano",
+   "competicao": "Carioca",
+   "inicio": "2027-01-20T21:30:00-03:00",
+   "semHora": false,
+   "local": "Kleber Andrade, Cariacica (ES)",
+   "mandante": false,
+   "transmissao": [
+    "Globo",
+    "ge TV",
+    "SporTV",
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6639",
+   "escudoAdv": "escudos/futebol-americano-c6b758.png",
+   "cartao": "j/ferj-6639/"
+  },
+  {
+   "id": "cbf-835525",
+   "modalidade": "futebol-masculino",
+   "adversario": "Palmeiras",
+   "competicao": "Supercopa do Brasil",
+   "inicio": "2027-01-24T16:00:00-03:00",
+   "semHora": false,
+   "local": "Mané Garrincha - Brasilia - DF",
+   "mandante": true,
+   "transmissao": [
+    "ge TV",
+    "Globo",
+    "Premiere",
+    "SporTV"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF",
+   "campeonatoCbf": "supercopa-do-brasil/profissional",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2027/flamengo-x-palmeiras/835525",
+   "escudoAdv": "escudos/futebol-palmeiras-26c301.png",
+   "cartao": "j/cbf-835525/"
+  },
+  {
+   "id": "ferj-6623",
+   "modalidade": "futebol-masculino",
+   "adversario": "Madureira",
+   "competicao": "Carioca",
+   "inicio": "2027-01-25T20:00:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6623",
+   "escudoAdv": "escudos/futebol-madureira-1ddf91.png",
+   "cartao": "j/ferj-6623/"
+  },
+  {
+   "id": "basica-2027-r1",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vila Nova",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-01-27T00:00:00-03:00",
+   "semHora": true,
+   "dias": "27 ou 28/01",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "1ª rodada · dia previsto: 27 ou 28/01",
+   "escudoAdv": "escudos/futebol-vila-nova.png",
+   "cartao": "j/basica-2027-r1/"
+  },
+  {
    "id": "cbv-2601572",
    "modalidade": "volei-feminino",
    "adversario": "Mackenzie",
@@ -4623,6 +7091,29 @@
    "cartao": "j/cbv-2601572/"
   },
   {
+   "id": "ferj-6627",
+   "modalidade": "futebol-masculino",
+   "adversario": "Botafogo",
+   "competicao": "Carioca",
+   "inicio": "2027-01-31T18:00:00-03:00",
+   "semHora": false,
+   "local": "Estádio Nilton Santos",
+   "mandante": false,
+   "transmissao": [
+    "Globo",
+    "ge TV",
+    "SporTV",
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6627",
+   "escudoAdv": "escudos/futebol-botafogo-db3e70.png",
+   "cartao": "j/ferj-6627/"
+  },
+  {
    "id": "cbv-2601575",
    "modalidade": "volei-feminino",
    "adversario": "Sancor Seguros Vôlei",
@@ -4642,6 +7133,25 @@
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "escudoAdv": "escudos/volei-sancor-seguros-volei-a16700.png",
    "cartao": "j/cbv-2601575/"
+  },
+  {
+   "id": "basica-2027-r2",
+   "modalidade": "futebol-masculino",
+   "adversario": "Athletico Paranaense",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-02-03T00:00:00-03:00",
+   "semHora": true,
+   "dias": "3 ou 4/02",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "2ª rodada · dia previsto: 3 ou 4/02",
+   "escudoAdv": "escudos/futebol-athletico-paranaense.png",
+   "cartao": "j/basica-2027-r2/"
   },
   {
    "id": "lnb-27356",
@@ -4678,6 +7188,48 @@
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-caixa-brasilia-basquete-e22d40.png",
    "cartao": "j/lnb-27362/"
+  },
+  {
+   "id": "ferj-6632",
+   "modalidade": "futebol-masculino",
+   "adversario": "Fluminense",
+   "competicao": "Carioca",
+   "inicio": "2027-02-06T16:30:00-03:00",
+   "semHora": false,
+   "local": "Maracanã",
+   "mandante": true,
+   "transmissao": [
+    "Globo",
+    "ge TV",
+    "SporTV",
+    "Premiere"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica+manual",
+   "fonteInfo": "FERJ",
+   "link": "https://www.fferj.com.br/partidas/6632",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
+   "cartao": "j/ferj-6632/"
+  },
+  {
+   "id": "basica-2027-r3",
+   "modalidade": "futebol-masculino",
+   "adversario": "Grêmio",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-02-10T00:00:00-03:00",
+   "semHora": true,
+   "dias": "10 ou 11/02",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "3ª rodada · dia previsto: 10 ou 11/02",
+   "escudoAdv": "escudos/futebol-gremio-ba2f40.webp",
+   "cartao": "j/basica-2027-r3/"
   },
   {
    "id": "lnb-27383",
@@ -4717,6 +7269,25 @@
    "link": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
    "escudoAdv": "escudos/volei-fluminense-e61ebe.png",
    "cartao": "j/cbv-2609577/"
+  },
+  {
+   "id": "basica-2027-r4",
+   "modalidade": "futebol-masculino",
+   "adversario": "Fortaleza",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-02-17T00:00:00-03:00",
+   "semHora": true,
+   "dias": "17 ou 18/02",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "4ª rodada · dia previsto: 17 ou 18/02",
+   "escudoAdv": "escudos/futebol-fortaleza.png",
+   "cartao": "j/basica-2027-r4/"
   },
   {
    "id": "lnb-27402",
@@ -4815,6 +7386,25 @@
    "cartao": "j/cbv-2601598/"
   },
   {
+   "id": "basica-2027-r5",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-03-10T00:00:00-03:00",
+   "semHora": true,
+   "dias": "10 ou 11/03",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "5ª rodada · dia previsto: 10 ou 11/03",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png",
+   "cartao": "j/basica-2027-r5/"
+  },
+  {
    "id": "lnb-27432",
    "modalidade": "basquete",
    "adversario": "Basket Osasco",
@@ -4831,6 +7421,25 @@
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-basket-osasco-449453.png",
    "cartao": "j/lnb-27432/"
+  },
+  {
+   "id": "basica-2027-r6",
+   "modalidade": "futebol-masculino",
+   "adversario": "Juventude",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-03-13T00:00:00-03:00",
+   "semHora": true,
+   "dias": "13, 14 ou 15/03",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "6ª rodada · dia previsto: 13, 14 ou 15/03",
+   "escudoAdv": "escudos/futebol-juventude.png",
+   "cartao": "j/basica-2027-r6/"
   },
   {
    "id": "cbv-2601606",
@@ -4911,6 +7520,25 @@
    "cartao": "j/cbv-2601613/"
   },
   {
+   "id": "basica-2027-r7",
+   "modalidade": "futebol-masculino",
+   "adversario": "Palmeiras",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-03-20T00:00:00-03:00",
+   "semHora": true,
+   "dias": "20 ou 21/03",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "7ª rodada · dia previsto: 20 ou 21/03",
+   "escudoAdv": "escudos/futebol-palmeiras-26c301.png",
+   "cartao": "j/basica-2027-r7/"
+  },
+  {
    "id": "cbv-2601618",
    "modalidade": "volei-feminino",
    "adversario": "Brusque",
@@ -4967,6 +7595,42 @@
    "escudoAdv": "escudos/basquete-mogi-basquete-daf842.png"
   },
   {
+   "id": "basica-2027-r8",
+   "modalidade": "futebol-masculino",
+   "adversario": "Santos",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-03-31T00:00:00-03:00",
+   "semHora": true,
+   "dias": "31/03 ou 1/04",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "8ª rodada · dia previsto: 31/03 ou 1/04",
+   "escudoAdv": "escudos/futebol-santos-7effcf.webp"
+  },
+  {
+   "id": "basica-2027-r9",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cruzeiro",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-04-03T00:00:00-03:00",
+   "semHora": true,
+   "dias": "3, 4 ou 5/04",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "9ª rodada · dia previsto: 3, 4 ou 5/04",
+   "escudoAdv": "escudos/futebol-cruzeiro-42d7c7.webp"
+  },
+  {
    "id": "lnb-27473",
    "modalidade": "basquete",
    "adversario": "Corinthians",
@@ -4982,6 +7646,24 @@
    "fonteInfo": "LNB",
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-corinthians-c187b9.png"
+  },
+  {
+   "id": "basica-2027-r10",
+   "modalidade": "futebol-masculino",
+   "adversario": "Fluminense",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-04-10T00:00:00-03:00",
+   "semHora": true,
+   "dias": "10, 11 ou 12/04",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "10ª rodada · dia previsto: 10, 11 ou 12/04",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
    "id": "lnb-27485",
@@ -5016,6 +7698,509 @@
    "fonteInfo": "LNB",
    "tabela": "NBB",
    "escudoAdv": "escudos/basquete-itatiaiucu-cruzeiro-basquete-afae7a.png"
+  },
+  {
+   "id": "basica-2027-r11",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vitória",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-04-17T00:00:00-03:00",
+   "semHora": true,
+   "dias": "17, 18 ou 19/04",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "11ª rodada · dia previsto: 17, 18 ou 19/04",
+   "escudoAdv": "escudos/futebol-vitoria-a96951.png"
+  },
+  {
+   "id": "basica-2027-r12",
+   "modalidade": "futebol-masculino",
+   "adversario": "Mirassol",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-04-24T00:00:00-03:00",
+   "semHora": true,
+   "dias": "24, 25 ou 26/04",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "12ª rodada · dia previsto: 24, 25 ou 26/04",
+   "escudoAdv": "escudos/futebol-mirassol-74dc30.webp"
+  },
+  {
+   "id": "basica-2027-r13",
+   "modalidade": "futebol-masculino",
+   "adversario": "Corinthians",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-05-01T00:00:00-03:00",
+   "semHora": true,
+   "dias": "1, 2 ou 3/05",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "13ª rodada · dia previsto: 1, 2 ou 3/05",
+   "escudoAdv": "escudos/futebol-corinthians-3e414a.png"
+  },
+  {
+   "id": "basica-2027-r14",
+   "modalidade": "futebol-masculino",
+   "adversario": "Bahia",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-05-08T00:00:00-03:00",
+   "semHora": true,
+   "dias": "8, 9 ou 10/05",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "14ª rodada · dia previsto: 8, 9 ou 10/05",
+   "escudoAdv": "escudos/futebol-bahia-9eba69.png"
+  },
+  {
+   "id": "basica-2027-r15",
+   "modalidade": "futebol-masculino",
+   "adversario": "Novorizontino",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-05-15T00:00:00-03:00",
+   "semHora": true,
+   "dias": "15, 16 ou 17/05",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "15ª rodada · dia previsto: 15, 16 ou 17/05",
+   "escudoAdv": "escudos/futebol-novorizontino.png"
+  },
+  {
+   "id": "basica-2027-r16",
+   "modalidade": "futebol-masculino",
+   "adversario": "Coritiba",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-05-22T00:00:00-03:00",
+   "semHora": true,
+   "dias": "22, 23 ou 24/05",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "16ª rodada · dia previsto: 22, 23 ou 24/05",
+   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png"
+  },
+  {
+   "id": "basica-2027-r17",
+   "modalidade": "futebol-masculino",
+   "adversario": "Red Bull Bragantino",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-05-29T00:00:00-03:00",
+   "semHora": true,
+   "dias": "29, 30 ou 31/05",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "17ª rodada · dia previsto: 29, 30 ou 31/05",
+   "escudoAdv": "escudos/futebol-red-bull-bragantino.png"
+  },
+  {
+   "id": "basica-2027-r18",
+   "modalidade": "futebol-masculino",
+   "adversario": "São Paulo",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-06-05T00:00:00-03:00",
+   "semHora": true,
+   "dias": "5 ou 6/06",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "18ª rodada · dia previsto: 5 ou 6/06",
+   "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
+  },
+  {
+   "id": "basica-2027-r19",
+   "modalidade": "futebol-masculino",
+   "adversario": "Atlético Mineiro",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-06-16T00:00:00-03:00",
+   "semHora": true,
+   "dias": "16 ou 17/06",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "19ª rodada · dia previsto: 16 ou 17/06",
+   "escudoAdv": "escudos/futebol-atletico-mineiro.png"
+  },
+  {
+   "id": "basica-2027-r20",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vila Nova",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-07-28T00:00:00-03:00",
+   "semHora": true,
+   "dias": "28 ou 29/07",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "20ª rodada · dia previsto: 28 ou 29/07",
+   "escudoAdv": "escudos/futebol-vila-nova.png"
+  },
+  {
+   "id": "basica-2027-r21",
+   "modalidade": "futebol-masculino",
+   "adversario": "Athletico Paranaense",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-07-31T00:00:00-03:00",
+   "semHora": true,
+   "dias": "31/07, 1 ou 2/08",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "21ª rodada · dia previsto: 31/07, 1 ou 2/08",
+   "escudoAdv": "escudos/futebol-athletico-paranaense.png"
+  },
+  {
+   "id": "basica-2027-r22",
+   "modalidade": "futebol-masculino",
+   "adversario": "Grêmio",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-08-04T00:00:00-03:00",
+   "semHora": true,
+   "dias": "4 ou 5/08",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "22ª rodada · dia previsto: 4 ou 5/08",
+   "escudoAdv": "escudos/futebol-gremio-ba2f40.webp"
+  },
+  {
+   "id": "basica-2027-r23",
+   "modalidade": "futebol-masculino",
+   "adversario": "Fortaleza",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-08-07T00:00:00-03:00",
+   "semHora": true,
+   "dias": "7, 8 ou 9/08",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "23ª rodada · dia previsto: 7, 8 ou 9/08",
+   "escudoAdv": "escudos/futebol-fortaleza.png"
+  },
+  {
+   "id": "basica-2027-r24",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vasco da Gama",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-08-14T00:00:00-03:00",
+   "semHora": true,
+   "dias": "14, 15 ou 16/08",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "24ª rodada · dia previsto: 14, 15 ou 16/08",
+   "escudoAdv": "escudos/futebol-vasco-da-gama.png"
+  },
+  {
+   "id": "basica-2027-r25",
+   "modalidade": "futebol-masculino",
+   "adversario": "Juventude",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-08-25T00:00:00-03:00",
+   "semHora": true,
+   "dias": "25 ou 26/08",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "25ª rodada · dia previsto: 25 ou 26/08",
+   "escudoAdv": "escudos/futebol-juventude.png"
+  },
+  {
+   "id": "basica-2027-r26",
+   "modalidade": "futebol-masculino",
+   "adversario": "Palmeiras",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-09-01T00:00:00-03:00",
+   "semHora": true,
+   "dias": "1 ou 2/09",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "26ª rodada · dia previsto: 1 ou 2/09",
+   "escudoAdv": "escudos/futebol-palmeiras-26c301.png"
+  },
+  {
+   "id": "basica-2027-r27",
+   "modalidade": "futebol-masculino",
+   "adversario": "Santos",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-09-04T00:00:00-03:00",
+   "semHora": true,
+   "dias": "4, 5 ou 6/09",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "27ª rodada · dia previsto: 4, 5 ou 6/09",
+   "escudoAdv": "escudos/futebol-santos-7effcf.webp"
+  },
+  {
+   "id": "basica-2027-r28",
+   "modalidade": "futebol-masculino",
+   "adversario": "Cruzeiro",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-09-11T00:00:00-03:00",
+   "semHora": true,
+   "dias": "11, 12 ou 13/09",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "28ª rodada · dia previsto: 11, 12 ou 13/09",
+   "escudoAdv": "escudos/futebol-cruzeiro-42d7c7.webp"
+  },
+  {
+   "id": "basica-2027-r29",
+   "modalidade": "futebol-masculino",
+   "adversario": "Fluminense",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-09-18T00:00:00-03:00",
+   "semHora": true,
+   "dias": "18 ou 19/09",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "29ª rodada · dia previsto: 18 ou 19/09",
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
+  },
+  {
+   "id": "basica-2027-r30",
+   "modalidade": "futebol-masculino",
+   "adversario": "Vitória",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-10-06T00:00:00-03:00",
+   "semHora": true,
+   "dias": "6 ou 7/10",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "30ª rodada · dia previsto: 6 ou 7/10",
+   "escudoAdv": "escudos/futebol-vitoria-a96951.png"
+  },
+  {
+   "id": "basica-2027-r31",
+   "modalidade": "futebol-masculino",
+   "adversario": "Mirassol",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-10-09T00:00:00-03:00",
+   "semHora": true,
+   "dias": "9, 10 ou 11/10",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "31ª rodada · dia previsto: 9, 10 ou 11/10",
+   "escudoAdv": "escudos/futebol-mirassol-74dc30.webp"
+  },
+  {
+   "id": "basica-2027-r32",
+   "modalidade": "futebol-masculino",
+   "adversario": "Corinthians",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-10-16T00:00:00-03:00",
+   "semHora": true,
+   "dias": "16, 17 ou 18/10",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "32ª rodada · dia previsto: 16, 17 ou 18/10",
+   "escudoAdv": "escudos/futebol-corinthians-3e414a.png"
+  },
+  {
+   "id": "basica-2027-r33",
+   "modalidade": "futebol-masculino",
+   "adversario": "Bahia",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-10-23T00:00:00-03:00",
+   "semHora": true,
+   "dias": "23, 24 ou 25/10",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "33ª rodada · dia previsto: 23, 24 ou 25/10",
+   "escudoAdv": "escudos/futebol-bahia-9eba69.png"
+  },
+  {
+   "id": "basica-2027-r34",
+   "modalidade": "futebol-masculino",
+   "adversario": "Novorizontino",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-10-27T00:00:00-03:00",
+   "semHora": true,
+   "dias": "27 ou 28/10",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "34ª rodada · dia previsto: 27 ou 28/10",
+   "escudoAdv": "escudos/futebol-novorizontino.png"
+  },
+  {
+   "id": "basica-2027-r35",
+   "modalidade": "futebol-masculino",
+   "adversario": "Coritiba",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-11-03T00:00:00-03:00",
+   "semHora": true,
+   "dias": "3 ou 4/11",
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "35ª rodada · dia previsto: 3 ou 4/11",
+   "escudoAdv": "escudos/futebol-coritiba-2c60dd.png"
+  },
+  {
+   "id": "basica-2027-r36",
+   "modalidade": "futebol-masculino",
+   "adversario": "Red Bull Bragantino",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-11-20T00:00:00-03:00",
+   "semHora": true,
+   "dias": "20, 21 ou 22/11",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "36ª rodada · dia previsto: 20, 21 ou 22/11",
+   "escudoAdv": "escudos/futebol-red-bull-bragantino.png"
+  },
+  {
+   "id": "basica-2027-r37",
+   "modalidade": "futebol-masculino",
+   "adversario": "São Paulo",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-11-27T00:00:00-03:00",
+   "semHora": true,
+   "dias": "27 ou 28/11",
+   "local": "",
+   "mandante": false,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "37ª rodada · dia previsto: 27 ou 28/11",
+   "escudoAdv": "escudos/futebol-sao-paulo-5b49a4.webp"
+  },
+  {
+   "id": "basica-2027-r38",
+   "modalidade": "futebol-masculino",
+   "adversario": "Atlético Mineiro",
+   "competicao": "Brasileirão Série A",
+   "inicio": "2027-12-01T00:00:00-03:00",
+   "semHora": true,
+   "local": "",
+   "mandante": true,
+   "transmissao": [],
+   "placar": null,
+   "status": "agendado",
+   "fonte": "automatica",
+   "fonteInfo": "CBF (tabela básica de 19/12/2026)",
+   "observacao": "38ª rodada · dia previsto: 1/12",
+   "escudoAdv": "escudos/futebol-atletico-mineiro.png"
   }
  ]
 }

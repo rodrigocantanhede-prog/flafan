@@ -899,6 +899,29 @@
   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2026/flamengo-x-corinthians/831969"
  },
  {
+  "id": "cbf-835525",
+  "modalidade": "futebol-masculino",
+  "adversario": "Palmeiras",
+  "competicao": "Supercopa do Brasil",
+  "inicio": "2027-01-24T16:00:00-03:00",
+  "semHora": false,
+  "local": "Mané Garrincha - Brasilia - DF",
+  "mandante": true,
+  "transmissao": [
+   "ge TV",
+   "Globo",
+   "Premiere",
+   "SporTV"
+  ],
+  "placar": null,
+  "status": "agendado",
+  "fonte": "automatica",
+  "fonteInfo": "CBF",
+  "campeonatoCbf": "supercopa-do-brasil/profissional",
+  "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F20002%2Fescudo.jpg&w=128&q=70",
+  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2027/flamengo-x-palmeiras/835525"
+ },
+ {
   "id": "cbf-832519",
   "modalidade": "base",
   "adversario": "Red Bull Bragantino",
