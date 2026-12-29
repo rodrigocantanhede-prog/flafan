@@ -27,7 +27,7 @@ export function infoDoJogo(j) {
   const jaDiz = { 'futebol-masculino': /./, base: /./, basquete: /nbb|basquete/i, 'volei-feminino': /superliga|v[oô]lei/i, 'volei-masculino': /superliga|v[oô]lei/i, 'futebol-feminino': /femin/i, futsal: /futsal/i }[j.modalidade];
   const comp = [MOD[j.modalidade] && !(jaDiz && jaDiz.test(j.competicao)) ? MOD[j.modalidade] : '', j.competicao, j.categoria && !String(j.competicao).includes(j.categoria) ? j.categoria : ''].filter(Boolean).join(' · ');
   const d = new Date(j.inicio);
-  const dia = maiuscula(fDia.format(d)).replace('-feira', '');
+  const dia = j.dias ? `Dia ${j.dias}` : maiuscula(fDia.format(d)).replace('-feira', '');
   const hora = j.semHora ? 'horário a definir' : fHora.format(d).replace(':00', 'h').replace(':', 'h');
   const placar = j.placar ? (flaCasa ? [j.placar.flamengo, j.placar.adversario] : [j.placar.adversario, j.placar.flamengo]) : null;
   const encerrado = j.status === 'encerrado';
