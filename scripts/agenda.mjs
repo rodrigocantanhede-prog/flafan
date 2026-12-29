@@ -29,7 +29,7 @@ export function montarAgenda(jogos, agora = Date.now()) {
   const proximos = jogosSo.filter((j) => new Date(j.inicio).getTime() > agora - 3 * 3600e3 && !j.placar).sort((a, b) => a.inicio.localeCompare(b.inicio)).slice(0, 40);
   const resultados = jogosSo.filter((j) => j.placar && j.status === 'encerrado' && new Date(j.inicio).getTime() <= agora).sort((a, b) => b.inicio.localeCompare(a.inicio)).slice(0, 20);
   const linhaProx = (j) => {
-    const quando = `${maiuscula(fDia.format(new Date(j.inicio)))}${j.semHora ? ', horário a definir' : `, às ${fHora.format(new Date(j.inicio))}`}`;
+    const quando = j.dias ? `Dia ${j.dias}, horário a definir` : `${maiuscula(fDia.format(new Date(j.inicio)))}${j.semHora ? ', horário a definir' : `, às ${fHora.format(new Date(j.inicio))}`}`;
     const canal = j.transmissao?.length ? `Onde assistir: ${j.transmissao.join(', ')}.` : 'Onde assistir: a confirmar.';
     return `<li><a href="../?jogo=${encodeURIComponent(j.id)}"><strong>${esc(confronto(j))}</strong></a> — ${esc(nomeComp(j))}<br>${esc(quando)}${j.local ? ` · ${esc(j.local)}` : ''}<br>${esc(canal)}</li>`;
   };

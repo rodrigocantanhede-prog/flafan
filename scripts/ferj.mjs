@@ -3,7 +3,7 @@
 // O site é feito em Next.js: os dados vêm no HTML em pedaços self.__next_f.push([1,"..."]), como linhas "id:{json}"
 // que se referenciam com "$id" (ex.: "mandante":"$124").
 
-import { dadosDaPagina } from './cbf.mjs';
+import { dadosDaPagina, objetos } from './cbf.mjs';
 import { nomeBonito } from './tabelas-oficiais.mjs';
 
 const BASE = 'https://www.fferj.com.br';
@@ -14,6 +14,14 @@ export const ID_FLAMENGO_FERJ = 30;
 export function nomeFerj(s) {
   const sigla = '(?:S\\.?\\s?A\\.?\\s?F\\.?|C\\.?\\s?R\\.?|E\\.?\\s?C\\.?|A\\.?\\s?C\\.?|F\\.?\\s?C\\.?|S\\.?\\s?C\\.?|A\\.?\\s?A\\.?|G\\.?\\s?R\\.?\\s?E\\.?\\s?S\\.?)';
   return String(s ?? '').replace(/\s*\([a-z]{2}\)\s*$/i, '').replace(new RegExp(`^${sigla}\\s+`, 'i'), '').replace(new RegExp(`\\s+${sigla}$`, 'i'), '').replace(/\s+/g, ' ').trim();
+}
+
+// nomes que a FERJ escreve do jeito oficial ou sem acento
+const ESTADIOS = [[/jornalista mario filho|maracana$/, 'Maracanã'], [/mangueirao/, 'Mangueirão, Belém (PA)'], [/arena (da )?amazonia/, 'Arena da Amazônia, Manaus (AM)'], [/kleber andrade/, 'Kleber Andrade, Cariacica (ES)'], [/nilton santos/, 'Estádio Nilton Santos']];
+function estadioFerj(nome) {
+  const s = String(nome ?? '').replace(/\s+/g, ' ').trim();
+  const chave = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return (ESTADIOS.find(([r]) => r.test(chave)) ?? [0, nomeBonito(s)])[1];
 }
 
 // monta o mapa id -> objeto e resolve as referências "$id"
@@ -41,7 +49,12 @@ const NUM_CAT = (nome) => Number((String(nome ?? '').match(/sub-?(\d+)/i) ?? [])
 
 // lê os jogos do Flamengo de uma página de partidas da FERJ
 export function lerPartidasFerj(html, { idadeMinima = 15, agora = Date.now() } = {}) {
-  const { mapa, resolver } = mapaDeLinhas(dadosDaPagina(html));
+  const txt = dadosDaPagina(html);
+  const { mapa, resolver } = mapaDeLinhas(txt);
+  // desde dez/2026 o site manda as partidas inteiras dentro de uma lista ("partidas":[{"id":...}]), e não mais uma por linha
+  if (![...mapa.values()].some((o) => o && typeof o === 'object' && 'statusPartida' in o)) {
+    for (const o of objetos(txt, 'id')) if ('statusPartida' in o && o.mandante) mapa.set(`p${o.id}`, o);
+  }
   const jogos = [];
   // todas as partidas da página, antes de qualquer filtro (para saber quando parar de virar páginas)
   jogos.brutos = [...mapa.values()].filter((o) => o && typeof o === 'object' && 'statusPartida' in o && o.mandante)
@@ -75,7 +88,7 @@ export function lerPartidasFerj(html, { idadeMinima = 15, agora = Date.now() } =
     const jogo = {
       id: `ferj-${p.id}`, modalidade: fem ? 'futebol-feminino' : base ? 'base' : 'futebol-masculino',
       adversario: nomeBonito(nomeFerj(adv.nome)), competicao, inicio, semHora: false,
-      local: nomeBonito(String(p.estadio?.nome ?? '').replace(/\s+/g, ' ').trim()), mandante: flaCasa, transmissao: [],
+      local: estadioFerj(p.estadio?.nome), mandante: flaCasa, transmissao: [],
       placar: temPlacar || aoVivo ? { flamengo: flaCasa ? gc : gv, adversario: flaCasa ? gv : gc } : null,
       status: /CANCEL/.test(status) ? 'cancelado' : /ADIAD/.test(status) ? 'adiado' : temPlacar ? 'encerrado' : aoVivo ? 'ao-vivo' : 'agendado',
       fonte: 'automatica', fonteInfo: 'FERJ',
@@ -100,9 +113,11 @@ async function baixar(u) {
 // cfg: { ativo, paginas (por aba), idadeMinima, desde }
 export async function lerFerj(cfg, log = () => {}) {
   const porId = new Map(), vistos = new Set();
-  for (const tab of ['agendados', 'finalizados']) {
+  // o site mostra só o mês atual se o ano não for pedido: lê este ano e o próximo (o calendário novo sai em dezembro)
+  const atual = Number(new Intl.DateTimeFormat('en', { timeZone: 'America/Sao_Paulo', year: 'numeric' }).format(new Date()));
+  for (const [tab, ano] of [['agendados', atual], ['agendados', atual + 1], ['finalizados', atual]]) {
     for (let pg = 1; pg <= (cfg?.paginas ?? 3); pg++) {
-      const lidos = lerPartidasFerj(await baixar(`${BASE}/partidas?clubeId=${ID_FLAMENGO_FERJ}&tab=${tab}&pg=${pg}`), cfg);
+      const lidos = lerPartidasFerj(await baixar(`${BASE}/partidas?clubeId=${ID_FLAMENGO_FERJ}&tab=${tab}&ano=${ano}&pg=${pg}`), cfg);
       await new Promise((r) => setTimeout(r, 1200));
       lidos.forEach((j) => porId.set(j.id, j));
       // para pela página "bruta" (com Sub-11 a Sub-14), não pela filtrada: página só de escolinha não interrompe a leitura

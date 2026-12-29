@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { lerCbf } from './cbf.mjs';
+import { lerCbf, jogosDaTabelaBasica } from './cbf.mjs';
 import { lerFerj } from './ferj.mjs';
 import { lerJogosCbv } from './cbv.mjs';
 import { lerTabelasOficiais, lerJogosLnb } from './tabelas-oficiais.mjs';
@@ -312,7 +312,7 @@ export function gerarIcs(jogos, titulo, carimbo = new Date()) {
     const fim = new Date(new Date(j.inicio).getTime() + 2 * 3600e3);
     const dia = j.inicio.slice(0, 10).replace(/-/g, '');
     const evento = j.tipo === 'evento';
-    const nome = evento ? `${j.esporte}: ${j.competicao}` : j.mandante === false ? `${j.adversario} x Flamengo` : `Flamengo x ${j.adversario}`;
+    const nome = (evento ? `${j.esporte}: ${j.competicao}` : j.mandante === false ? `${j.adversario} x Flamengo` : `Flamengo x ${j.adversario}`) + (j.dias ? ` (dia ${j.dias})` : '');
     const multiDia = evento && j.fim && j.fim !== j.inicio.slice(0, 10);
     const diaSeguinte = (d) => new Date(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10) + 1)).toISOString().slice(0, 10).replace(/-/g, '');
     const onde = j.transmissao.length ? `Onde assistir: ${j.transmissao.join(', ')}` : 'Onde assistir: a confirmar';
@@ -696,7 +696,8 @@ async function main() {
     }
     const jogosCbf = [...r.jogos, ...cacheCbf.filter((j) => falhas.has(j.campeonatoCbf))];
     if (r.jogos.length || !falhas.size) await writeFile(cacheCbfArq, JSON.stringify(jogosCbf, null, 1));
-    automaticos = juntarCbf(automaticos.filter((j) => !String(j.id).startsWith('cbf-')), jogosCbf);
+    const basicos = jogosDaTabelaBasica(await lerJson(path.join(DATA, 'tabela-basica.json'), null), jogosCbf, mesmoTime);
+    automaticos = juntarCbf(automaticos.filter((j) => !/^(cbf|basica)-/.test(String(j.id))), [...jogosCbf, ...basicos]);
     campeonatosApi.push(...r.tabelas);
   }
 

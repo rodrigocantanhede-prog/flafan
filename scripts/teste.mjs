@@ -483,3 +483,19 @@ import { lerProximosJogos, lerClassificacao, dataDoSite } from './site-flamengo.
   assert.deepEqual([minas.id, minas.transmissao, minas.ingresso, minas.competicao], ['cbv-3', ['SporTV 2'], 'https://x', 'Superliga Feminina']);
   console.log('✓ Agenda da CBV: jogos do vôlei com canal, ginásio e placar em sets');
 }
+
+{
+  const { lerPartidasFerj } = await import('./ferj.mjs');
+  const { jogosDaTabelaBasica } = await import('./cbf.mjs');
+  const p = { id: 6607, linkIngressos: null, data: '$D2027-01-14T21:30:00.000Z', placarMandante: null, placarVisitante: null, visitante: { id: 54, nome: 'Boavista Sport Club S.A.F' }, mandante: { id: 30, nome: 'C.R Flamengo' },
+    campeonatoCategoriaTemporada: { id: 769, campeonatoCategoria: { id: 1, nome: 'Profissional' }, campeonato: { id: 2, nome: 'Estadual' }, genero: 'MASCULINO' }, fase: null, statusPartida: 'AGENDADO', estadio: { nome: 'JORNALISTA MARIO FILHO' } };
+  const linha = `3f:["$","main",null,{"partidas":[${JSON.stringify(p)}]}]\n`;
+  const [f] = lerPartidasFerj(`<script>self.__next_f.push([1,${JSON.stringify(linha)}])</script>`);
+  assert.equal(f.inicio, '2027-01-14T21:30:00-03:00'); assert.equal(f.modalidade, 'futebol-masculino'); assert.equal(f.mandante, true); assert.equal(f.local, 'Maracanã');
+  const basica = { ano: 2027, modalidade: 'futebol-masculino', competicao: 'Brasileirão Série A', campeonatoCbf: 'campeonato-brasileiro/serie-a', fonte: 'CBF', jogos: [{ rodada: 7, adversario: 'Palmeiras', casa: false, data: '2027-03-20', dias: '20 ou 21/03' }, { rodada: 26, adversario: 'Palmeiras', casa: true, data: '2027-09-01', dias: '1 ou 2/09' }] };
+  const igual = (a, b) => a === b;
+  assert.equal(jogosDaTabelaBasica(basica, [], igual).length, 2);
+  const r = jogosDaTabelaBasica(basica, [{ campeonatoCbf: 'campeonato-brasileiro/serie-a', inicio: '2027-03-21T16:00:00-03:00', mandante: false, adversario: 'Palmeiras' }], igual);
+  assert.deepEqual(r.map((j) => j.id), ['basica-2027-r26'], 'jogo com dia marcado pela CBF sai da tabela básica');
+  console.log('✓ FERJ no formato novo e tabela básica do Brasileirão');
+}

@@ -150,7 +150,12 @@ export async function lerCbf(cfg, log = () => {}) {
       let falhou = false;
       for (const ano of anos) {
         try {
-          const lidos = lerJogosDoTime(await baixar(`/times/${c.campeonato}/${c.categoria}/${ano}/${ID_FLAMENGO}`), c, Date.now(), cfg.desde);
+          let lidos = lerJogosDoTime(await baixar(`/times/${c.campeonato}/${c.categoria}/${ano}/${ID_FLAMENGO}`), c, Date.now(), cfg.desde);
+          // temporada nova: a CBF às vezes publica o jogo primeiro na página do campeonato (ex.: Supercopa de 2027)
+          if (!lidos.length && ano >= atual) {
+            await pausa();
+            try { lidos = lerJogosDoTime(await baixar(`/tabelas/${c.campeonato}/${c.categoria}/${ano}`), c, Date.now(), cfg.desde); } catch { /* página ainda não existe */ }
+          }
           jogos.push(...lidos);
           if (lidos.length || !futuro(ano)) log(`CBF: ${c.nome} ${ano} — ${lidos.length} jogos do Flamengo.`);
         } catch (e) {
@@ -188,11 +193,11 @@ export async function lerCbf(cfg, log = () => {}) {
       if (!achou) problemas.push(erro ? `CBF (tabela ${c.tabela}): ${erro.message} — mantive a publicada antes.` : `CBF: tabela ${c.tabela} sem fase por pontos com o Flamengo — mantive a publicada antes.`);
     }
   }
-  // onde assistir: a página de cada jogo traz o canal oficial ("canais":"Premiere"). Só jogos de ontem até 14 dias à frente.
+  // onde assistir: a página de cada jogo traz o canal oficial ("canais":"Premiere"). Só jogos de ontem até 35 dias à frente.
   const agora = Date.now();
   for (const j of jogos) {
     const t = new Date(j.inicio).getTime();
-    if (!j.link || t < agora - 864e5 || t > agora + 14 * 864e5) continue;
+    if (!j.link || t < agora - 864e5 || t > agora + 35 * 864e5) continue;
     try {
       const canais = lerCanais(await baixarUrl(j.link));
       if (canais.length) j.transmissao = canais;
@@ -200,4 +205,17 @@ export async function lerCbf(cfg, log = () => {}) {
     await pausa();
   }
   return { jogos, tabelas, problemas, campeonatosComFalha };
+}
+
+// Tabela básica (data/tabela-basica.json): a CBF divulga os confrontos com os dias previstos meses antes do horário.
+// Só entram os jogos que ainda não têm dia marcado no site da CBF (mesmo adversário, mesmo mando).
+export function jogosDaTabelaBasica(basica, oficiais, mesmoTime) {
+  if (!basica?.jogos?.length) return [];
+  const jaTem = (b) => oficiais.some((j) => j.campeonatoCbf === basica.campeonatoCbf && j.inicio.startsWith(`${basica.ano}-`) &&
+    j.mandante === b.casa && (mesmoTime(j.adversario, b.adversario) || mesmoTime(b.adversario, j.adversario)));
+  return basica.jogos.filter((b) => !jaTem(b)).map((b) => ({
+    id: `basica-${basica.ano}-r${b.rodada}`, modalidade: basica.modalidade, adversario: b.adversario, competicao: basica.competicao,
+    inicio: `${b.data}T00:00:00-03:00`, semHora: true, ...(/ ou /.test(b.dias) ? { dias: b.dias } : {}), local: '', mandante: b.casa, transmissao: [], placar: null, status: 'agendado',
+    fonte: 'automatica', fonteInfo: basica.fonte, observacao: `${b.rodada}ª rodada · dia previsto: ${b.dias}`,
+  }));
 }

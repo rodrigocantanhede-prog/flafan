@@ -255,7 +255,7 @@ function linhaCompacta(j) {
       valor = '<span class="lc-hora apagado">– × –</span>'; legenda = 'Sem placar';
     } else {
       valor = `<span class="lc-hora">${j.semHora ? '--:--' : fHora.format(data)}</span>`;
-      legenda = j.status === 'ao-vivo' ? 'Ao vivo' : j.semHora ? 'Horário a definir' : '';
+      legenda = j.status === 'ao-vivo' ? 'Ao vivo' : j.dias ? `Dia ${esc(j.dias)}` : j.semHora ? 'Horário a definir' : '';
     }
   }
   const comp = j.tipo === 'evento' ? 'Olímpicos' : (j.competicao || m.nome || '');
@@ -297,7 +297,7 @@ function cartao(j, destaque = false) {
   } else if (terminou || (!j.semHora && data.getTime() + DURACAO < Date.now())) {
     centro = `<div class="hora-grande a-definir">– × –</div><div class="centro-legenda">Placar não informado</div>`;
   } else if (j.semHora) {
-    centro = `<div class="hora-grande a-definir">--:--</div><div class="centro-legenda">Horário a definir</div>`;
+    centro = `<div class="hora-grande a-definir">--:--</div><div class="centro-legenda">${j.dias ? `Dia ${esc(j.dias)}` : 'Horário a definir'}</div>`;
   } else {
     centro = `<div class="hora-grande">${fHora.format(data)}</div>`;
   }
@@ -535,7 +535,7 @@ function abrirJogo(id) {
       centro = `<div class="fj-placar">${pe}<i>–</i>${pd}</div><div class="fj-leg">${jaTerminou(j) ? 'Fim' : 'Parcial'}</div>`;
     } else {
       const dia = rotuloDia(data);
-      centro = `<div class="fj-hora">${j.semHora ? '--:--' : fHora.format(data)}</div><div class="fj-leg">${esc(/^(Hoje|Amanhã|Ontem)$/.test(dia) ? dia : fDiaCurto.format(data))}</div>`;
+      centro = `<div class="fj-hora">${j.semHora ? '--:--' : fHora.format(data)}</div><div class="fj-leg">${esc(j.dias ? `Dia ${j.dias}` : /^(Hoje|Amanhã|Ontem)$/.test(dia) ? dia : fDiaCurto.format(data))}</div>`;
     }
     topo = `<div class="fj-comp">${esc(j.competicao || m.nome)}${j.categoria ? ' · ' + esc(j.categoria) : ''}</div>
       <div class="fj-confronto">${esq}<div class="fj-centro">${centro}</div>${dir}</div>`;
@@ -825,7 +825,7 @@ function textoDoJogo(j) {
     return `${casa} ${pc} x ${pf} ${fora}${jaTerminou(j) ? '' : ' (parcial)'} — ${comp}`;
   }
   const dia = fDiaTexto.format(new Date(j.inicio)).replace(/\.,?/, ',');
-  const quando = j.semHora ? `${dia}, horário a definir` : `${dia} às ${fHora.format(new Date(j.inicio))}`;
+  const quando = j.dias ? `dia ${j.dias}, horário a definir` : j.semHora ? `${dia}, horário a definir` : `${dia} às ${fHora.format(new Date(j.inicio))}`;
   const onde = j.transmissao?.length ? `\n📺 ${j.transmissao.join(', ')}` : '';
   return `${casa} x ${fora} — ${comp}\n🗓️ ${quando}${j.local ? `\n📍 ${j.local}` : ''}${onde}`;
 }
