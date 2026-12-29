@@ -1,19 +1,24 @@
 {
- "atualizadoEm": "2026-12-29T03:45:57.379Z",
+ "atualizadoEm": "2026-12-29T09:36:56.757Z",
  "de": "2026-12-22",
  "ate": "2026-12-29",
  "origem": [
   {
    "nome": "(direto, app instalado ou WhatsApp)",
-   "paginas": 41,
-   "visitas": 41
+   "paginas": 42,
+   "visitas": 42
+  },
+  {
+   "nome": "aimanhunt.online",
+   "paginas": 1,
+   "visitas": 1
   }
  ],
  "aparelho": [
   {
    "nome": "desktop",
-   "paginas": 26,
-   "visitas": 26
+   "paginas": 28,
+   "visitas": 28
   },
   {
    "nome": "mobile",
@@ -34,11 +39,16 @@
   },
   {
    "nome": "US",
-   "paginas": 8,
-   "visitas": 8
+   "paginas": 9,
+   "visitas": 9
   },
   {
    "nome": "GB",
+   "paginas": 1,
+   "visitas": 1
+  },
+  {
+   "nome": "RU",
    "paginas": 1,
    "visitas": 1
   },
@@ -51,8 +61,8 @@
  "pagina": [
   {
    "nome": "/",
-   "paginas": 41,
-   "visitas": 41
+   "paginas": 43,
+   "visitas": 43
   }
  ]
 }
