@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T09:42:43.839Z",
+ "atualizadoEm": "2026-12-30T09:50:25.281Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -1090,7 +1090,7 @@
   {
    "id": "cbf-834078",
    "modalidade": "base",
-   "adversario": "Porto Vitória F. C.",
+   "adversario": "Porto Vitória",
    "competicao": "Copa do Brasil Sub-15",
    "inicio": "2026-04-26T15:00:00-03:00",
    "semHora": false,
@@ -1105,9 +1105,9 @@
    "fonte": "automatica",
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/sub-15",
-   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria-f-c/834078",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria/834078",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-porto-vitoria-f-c-359e2e.webp"
+   "escudoAdv": "escudos/futebol-porto-vitoria-359e2e.webp"
   },
   {
    "id": "cbf-834043",
@@ -5261,24 +5261,6 @@
    "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vasco-da-gama-saf-x-flamengo/832212",
    "tabela": "Brasileirão Série A",
    "escudoAdv": "escudos/futebol-vasco-5dbf77.webp"
-  },
-  {
-   "id": "ferj-6424",
-   "modalidade": "base",
-   "adversario": "Sampaio Corrêa F.E Ltda",
-   "competicao": "Carioca Sub-20",
-   "inicio": "2026-10-30T15:00:00-03:00",
-   "semHora": false,
-   "local": "Ninho do Urubu",
-   "mandante": true,
-   "transmissao": [],
-   "placar": null,
-   "status": "agendado",
-   "fonte": "automatica",
-   "fonteInfo": "FERJ",
-   "link": "https://www.fferj.com.br/partidas/6424",
-   "categoria": "Sub-20",
-   "escudoAdv": "escudos/futebol-sampaio-correa-f-e-ltda-04f6ce.png"
   },
   {
    "id": "ferj-6382",

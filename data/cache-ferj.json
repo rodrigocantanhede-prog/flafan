@@ -2298,24 +2298,6 @@
   "categoria": "Sub-15"
  },
  {
-  "id": "ferj-6424",
-  "modalidade": "base",
-  "adversario": "Sampaio Corrêa F.E Ltda",
-  "competicao": "Carioca Sub-20",
-  "inicio": "2026-10-30T15:00:00-03:00",
-  "semHora": false,
-  "local": "Ninho do Urubu",
-  "mandante": true,
-  "transmissao": [],
-  "placar": null,
-  "status": "agendado",
-  "fonte": "automatica",
-  "fonteInfo": "FERJ",
-  "escudoReserva": "https://static.fferj.com.br/media/upload/time/img_icone_171.png",
-  "link": "https://www.fferj.com.br/partidas/6424",
-  "categoria": "Sub-20"
- },
- {
   "id": "ferj-6382",
   "modalidade": "base",
   "adversario": "Sampaio Corrêa F.E Ltda",
