@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T01:11:19.874Z",
+ "atualizadoEm": "2026-12-30T01:55:50.420Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -1090,7 +1090,7 @@
   {
    "id": "cbf-834078",
    "modalidade": "base",
-   "adversario": "Porto Vitória F. C.",
+   "adversario": "Porto Vitória",
    "competicao": "Copa do Brasil Sub-15",
    "inicio": "2026-04-26T15:00:00-03:00",
    "semHora": false,
@@ -1105,9 +1105,9 @@
    "fonte": "automatica",
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/sub-15",
-   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria-f-c/834078",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria/834078",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-porto-vitoria-f-c-359e2e.webp"
+   "escudoAdv": "escudos/futebol-porto-vitoria-359e2e.webp"
   },
   {
    "id": "cbf-834043",
@@ -7591,7 +7591,8 @@
    "fonte": "automatica",
    "fonteInfo": "LNB",
    "tabela": "NBB",
-   "escudoAdv": "escudos/basquete-mogi-basquete-daf842.png"
+   "escudoAdv": "escudos/basquete-mogi-basquete-daf842.png",
+   "cartao": "j/lnb-27469/"
   },
   {
    "id": "basica-2027-r8",
