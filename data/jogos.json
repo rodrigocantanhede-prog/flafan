@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T09:50:25.281Z",
+ "atualizadoEm": "2026-12-30T23:42:50.743Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -1090,7 +1090,7 @@
   {
    "id": "cbf-834078",
    "modalidade": "base",
-   "adversario": "Porto Vitória",
+   "adversario": "Porto Vitória F. C.",
    "competicao": "Copa do Brasil Sub-15",
    "inicio": "2026-04-26T15:00:00-03:00",
    "semHora": false,
@@ -1105,9 +1105,9 @@
    "fonte": "automatica",
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/sub-15",
-   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria/834078",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria-f-c/834078",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-porto-vitoria-359e2e.webp"
+   "escudoAdv": "escudos/futebol-porto-vitoria-f-c-359e2e.webp"
   },
   {
    "id": "cbf-834043",
@@ -6375,8 +6375,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6589",
    "observacao": "Fluminense campeão (4 x 2 no agregado); Flamengo vice-campeão",
-   "escudoAdv": "escudos/futebol-fluminense-9265d1.png",
-   "cartao": "j/ferj-6589/"
+   "escudoAdv": "escudos/futebol-fluminense-9265d1.png"
   },
   {
    "id": "e-f3a32d5abf",
