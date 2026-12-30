@@ -878,6 +878,27 @@
   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2026/vitoria-x-flamengo/834029"
  },
  {
+  "id": "cbf-831969",
+  "modalidade": "futebol-masculino",
+  "adversario": "Corinthians",
+  "competicao": "Supercopa do Brasil",
+  "inicio": "2026-02-01T16:00:00-03:00",
+  "semHora": false,
+  "local": "Mané Garrincha - Brasilia - DF",
+  "mandante": true,
+  "transmissao": [],
+  "placar": {
+   "flamengo": 0,
+   "adversario": 2
+  },
+  "status": "encerrado",
+  "fonte": "automatica",
+  "fonteInfo": "CBF",
+  "campeonatoCbf": "supercopa-do-brasil/profissional",
+  "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F20001%2Fescudo.jpg&w=128&q=70",
+  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2026/flamengo-x-corinthians/831969"
+ },
+ {
   "id": "cbf-835525",
   "modalidade": "futebol-masculino",
   "adversario": "Palmeiras",
@@ -1823,7 +1844,7 @@
  {
   "id": "cbf-834078",
   "modalidade": "base",
-  "adversario": "Porto Vitória F. C.",
+  "adversario": "Porto Vitória",
   "competicao": "Copa do Brasil Sub-15",
   "inicio": "2026-04-26T15:00:00-03:00",
   "semHora": false,
@@ -1839,7 +1860,7 @@
   "fonteInfo": "CBF",
   "campeonatoCbf": "copa-do-brasil/sub-15",
   "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F53162%2Fescudo.jpg&w=128&q=70",
-  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria-f-c/834078",
+  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria/834078",
   "categoria": "Sub-15"
  },
  {
@@ -3078,49 +3099,5 @@
   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-sub-20/2026/flamengo-x-sao-paulo/834710",
   "categoria": "Sub-20",
   "tabela": "Brasileiro Feminino Sub-20"
- },
- {
-  "id": "cbf-831969",
-  "modalidade": "futebol-masculino",
-  "adversario": "Corinthians",
-  "competicao": "Supercopa do Brasil",
-  "inicio": "2026-02-01T16:00:00-03:00",
-  "semHora": false,
-  "local": "Mané Garrincha - Brasilia - DF",
-  "mandante": true,
-  "transmissao": [],
-  "placar": {
-   "flamengo": 0,
-   "adversario": 2
-  },
-  "status": "encerrado",
-  "fonte": "automatica",
-  "fonteInfo": "CBF",
-  "campeonatoCbf": "supercopa-do-brasil/profissional",
-  "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F20001%2Fescudo.jpg&w=128&q=70",
-  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2026/flamengo-x-corinthians/831969"
- },
- {
-  "id": "cbf-835525",
-  "modalidade": "futebol-masculino",
-  "adversario": "Palmeiras",
-  "competicao": "Supercopa do Brasil",
-  "inicio": "2027-01-24T16:00:00-03:00",
-  "semHora": false,
-  "local": "Mané Garrincha - Brasilia - DF",
-  "mandante": true,
-  "transmissao": [
-   "ge TV",
-   "Globo",
-   "Premiere",
-   "SporTV"
-  ],
-  "placar": null,
-  "status": "agendado",
-  "fonte": "automatica",
-  "fonteInfo": "CBF",
-  "campeonatoCbf": "supercopa-do-brasil/profissional",
-  "escudoReserva": "https://www.cbf.com.br/_next/image?url=https%3A%2F%2Fconteudo.cbf.com.br%2Fclubes%2F20002%2Fescudo.jpg&w=128&q=70",
-  "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/profissional/2027/flamengo-x-palmeiras/835525"
  }
 ]

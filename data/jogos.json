@@ -1,9 +1,8 @@
 {
- "atualizadoEm": "2026-12-29T20:51:45.482Z",
+ "atualizadoEm": "2026-12-30T01:05:26.802Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
-  "CBF (Supercopa do Brasil 2026, jogos): The operation was aborted due to timeout",
   "CBF: tabela Brasileiro Feminino Sub-17 sem fase por pontos com o Flamengo — mantive a publicada antes.",
   "Site da LNB (agenda do NBB): respondeu 403 — mantive a última leitura.",
   "Site da LNB (tabela NBB): respondeu 403 — mantive a da planilha."
@@ -1091,7 +1090,7 @@
   {
    "id": "cbf-834078",
    "modalidade": "base",
-   "adversario": "Porto Vitória F. C.",
+   "adversario": "Porto Vitória",
    "competicao": "Copa do Brasil Sub-15",
    "inicio": "2026-04-26T15:00:00-03:00",
    "semHora": false,
@@ -1106,9 +1105,9 @@
    "fonte": "automatica",
    "fonteInfo": "CBF",
    "campeonatoCbf": "copa-do-brasil/sub-15",
-   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria-f-c/834078",
+   "link": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-15/2026/flamengo-x-porto-vitoria/834078",
    "categoria": "Sub-15",
-   "escudoAdv": "escudos/futebol-porto-vitoria-f-c-359e2e.webp"
+   "escudoAdv": "escudos/futebol-porto-vitoria-359e2e.webp"
   },
   {
    "id": "cbf-834043",
