@@ -719,7 +719,10 @@ async function main() {
     try {
       const lidos = await lerFerj(cfg.ferj, log);
       const ids = new Set(lidos.map((j) => j.id));
-      jogosFerj = [...lidos, ...cacheFerj.filter((j) => !ids.has(j.id) && new Date(j.inicio).getTime() < Date.now() &&
+      // a FERJ às vezes recadastra o jogo com outro número: some a cópia guardada sem placar do mesmo dia e adversário
+      const chave = (j) => `${j.modalidade}|${j.categoria ?? ''}|${j.inicio.slice(0, 10)}|${slug(j.adversario)}`;
+      const lidosChave = new Set(lidos.map(chave));
+      jogosFerj = [...lidos, ...cacheFerj.filter((j) => !ids.has(j.id) && !(!j.placar && lidosChave.has(chave(j))) && new Date(j.inicio).getTime() < Date.now() &&
         (!cfg.ferj.desde || j.inicio.slice(0, 10) >= cfg.ferj.desde))];
       await writeFile(cacheFerjArq, JSON.stringify(jogosFerj, null, 1));
     } catch (e) { problemas.push(`Site da FERJ: ${e.message} — mantive a última leitura.`); }
