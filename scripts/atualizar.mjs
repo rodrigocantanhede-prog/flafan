@@ -354,6 +354,13 @@ async function lerJson(arq, padrao) {
 
 // ---------- escudos dos times ----------
 // Baixa cada escudo uma vez para a pasta escudos/ e reaproveita nos dias seguintes.
+// a FERJ às vezes recadastra um jogo com outro número: some a cópia sem placar quando existe a do mesmo dia e adversário com placar
+export function semRepetidosFerj(jogos) {
+  const chave = (j) => `${j.modalidade}|${j.categoria ?? ''}|${j.inicio.slice(0, 10)}|${slug(j.adversario)}`;
+  const comPlacar = new Set(jogos.filter((j) => j.placar).map(chave));
+  return jogos.filter((j) => j.placar || !comPlacar.has(chave(j)));
+}
+
 export const slug = (s) => semAcento(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const GRUPO = { 'futebol-masculino': 'futebol', 'futebol-feminino': 'futebol', base: 'futebol', futsal: 'futebol', basquete: 'basquete', 'volei-masculino': 'volei', 'volei-feminino': 'volei' };
 const HOST = { futebol: 'v3.football.api-sports.io', basquete: 'v1.basketball.api-sports.io', volei: 'v1.volleyball.api-sports.io' };
@@ -717,13 +724,11 @@ async function main() {
     const cacheFerj = await lerJson(cacheFerjArq, []);
     let jogosFerj = cacheFerj;
     try {
-      const lidos = await lerFerj(cfg.ferj, log);
+      const lidos = semRepetidosFerj(await lerFerj(cfg.ferj, log));
       const ids = new Set(lidos.map((j) => j.id));
-      // a FERJ às vezes recadastra o jogo com outro número: some a cópia guardada sem placar do mesmo dia e adversário
-      const chave = (j) => `${j.modalidade}|${j.categoria ?? ''}|${j.inicio.slice(0, 10)}|${slug(j.adversario)}`;
-      const lidosChave = new Set(lidos.map(chave));
-      jogosFerj = [...lidos, ...cacheFerj.filter((j) => !ids.has(j.id) && !(!j.placar && lidosChave.has(chave(j))) && new Date(j.inicio).getTime() < Date.now() &&
+      jogosFerj = [...lidos, ...cacheFerj.filter((j) => !ids.has(j.id) && new Date(j.inicio).getTime() < Date.now() &&
         (!cfg.ferj.desde || j.inicio.slice(0, 10) >= cfg.ferj.desde))];
+      jogosFerj = semRepetidosFerj(jogosFerj);
       await writeFile(cacheFerjArq, JSON.stringify(jogosFerj, null, 1));
     } catch (e) { problemas.push(`Site da FERJ: ${e.message} — mantive a última leitura.`); }
     automaticos = juntarCbf(automaticos.filter((j) => !String(j.id).startsWith('ferj-')), jogosFerj);

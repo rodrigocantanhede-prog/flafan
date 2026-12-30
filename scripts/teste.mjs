@@ -499,3 +499,11 @@ import { lerProximosJogos, lerClassificacao, dataDoSite } from './site-flamengo.
   assert.deepEqual(r.map((j) => j.id), ['basica-2027-r26'], 'jogo com dia marcado pela CBF sai da tabela básica');
   console.log('✓ FERJ no formato novo e tabela básica do Brasileirão');
 }
+
+{
+  const { semRepetidosFerj } = await import('./atualizar.mjs');
+  const b = { modalidade: 'base', categoria: 'Sub-20', inicio: '2026-10-30T15:00:00-03:00', adversario: 'Sampaio Corrêa', placar: null };
+  const r = semRepetidosFerj([{ ...b, id: 'velho' }, { ...b, id: 'novo', placar: { flamengo: 1, adversario: 1 } }, { ...b, id: 'outro', categoria: 'Sub-17' }]);
+  assert.deepEqual(r.map((j) => j.id), ['novo', 'outro']);
+  console.log('✓ Jogo recadastrado pela FERJ não aparece duas vezes');
+}
