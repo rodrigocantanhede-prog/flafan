@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T09:36:47.707Z",
+ "atualizadoEm": "2026-12-30T09:39:47.730Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -6813,8 +6813,11 @@
     "Xsports",
     "Flamengo TV"
    ],
-   "placar": null,
-   "status": "agendado",
+   "placar": {
+    "flamengo": 90,
+    "adversario": 77
+   },
+   "status": "encerrado",
    "fonte": "automatica+manual",
    "fonteInfo": "LNB",
    "tabela": "NBB",
