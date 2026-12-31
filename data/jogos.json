@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T23:42:50.743Z",
+ "atualizadoEm": "2026-12-31T06:37:42.204Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -7594,7 +7594,8 @@
    "fonte": "automatica",
    "fonteInfo": "CBF (tabela básica de 19/12/2026)",
    "observacao": "8ª rodada · dia previsto: 31/03 ou 1/04",
-   "escudoAdv": "escudos/futebol-santos-7effcf.webp"
+   "escudoAdv": "escudos/futebol-santos-7effcf.webp",
+   "cartao": "j/basica-2027-r8/"
   },
   {
    "id": "basica-2027-r9",
