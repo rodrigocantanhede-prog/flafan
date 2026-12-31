@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T09:36:37.924Z",
+ "atualizadoEm": "2026-12-31T09:39:23.657Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -6988,6 +6988,26 @@
    "link": "https://www.fferj.com.br/partidas/6639",
    "escudoAdv": "escudos/futebol-americano-c6b758.png",
    "cartao": "j/ferj-6639/"
+  },
+  {
+   "id": "m-a27aae04ea",
+   "transmissao": [
+    "SporTV"
+   ],
+   "placar": null,
+   "status": "agendado",
+   "mandante": false,
+   "local": "Arena Unifacisa, Campina Grande (PB)",
+   "competicao": "Copa Super 8 – Quartas de final",
+   "fonte": "manual",
+   "modalidade": "basquete",
+   "adversario": "Unifacisa",
+   "inicio": "2027-01-24T11:00:00-03:00",
+   "semHora": false,
+   "observacao": "Jogo único; quem vencer vai à semifinal",
+   "fonteInfo": "LNB (tabela da Copa Super 8)",
+   "escudoAdv": "escudos/basquete-unifacisa-f360c0.png",
+   "cartao": "j/m-a27aae04ea/"
   },
   {
    "id": "cbf-835525",
