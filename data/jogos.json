@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T09:39:23.657Z",
+ "atualizadoEm": "2027-01-01T02:49:11.018Z",
  "exemplo": false,
  "avisos": [
   "Site do Flamengo: tabela Brasileirão Série A vazia ou incompleta — mantive a da planilha.",
@@ -1867,7 +1867,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/4363",
    "categoria": "Sub-16",
-   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png"
+   "escudoAdv": "escudos/futebol-portuguesa-bb6ab1.png"
   },
   {
    "id": "cbf-832371",
@@ -3192,7 +3192,7 @@
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/5657",
    "categoria": "Sub-20",
-   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png"
+   "escudoAdv": "escudos/futebol-portuguesa-bb6ab1.png"
   },
   {
    "id": "cbf-832100",
@@ -6862,7 +6862,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6607",
-   "escudoAdv": "escudos/futebol-boavista-7f1d3a.jpg",
+   "escudoAdv": "escudos/futebol-boavista-31cc19.png",
    "cartao": "j/ferj-6607/"
   },
   {
@@ -6906,7 +6906,7 @@
    "fonte": "automatica+manual",
    "fonteInfo": "FERJ",
    "link": "https://www.fferj.com.br/partidas/6612",
-   "escudoAdv": "escudos/futebol-portuguesa-fc36b1.png",
+   "escudoAdv": "escudos/futebol-portuguesa-bb6ab1.png",
    "cartao": "j/ferj-6612/"
   },
   {
