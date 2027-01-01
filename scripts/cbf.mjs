@@ -159,7 +159,7 @@ export async function lerCbf(cfg, log = () => {}) {
           jogos.push(...lidos);
           if (lidos.length || !futuro(ano)) log(`CBF: ${c.nome} ${ano} — ${lidos.length} jogos do Flamengo.`);
         } catch (e) {
-          if (futuro(ano) && /respondeu 404/.test(e.message)) continue; // ano que vem ainda não publicado
+          if (ano >= atual && /respondeu 404/.test(e.message)) { await pausa(); continue; } // temporada ainda não publicada pela CBF
           problemas.push(`CBF (${c.nome} ${ano}, jogos): ${e.message}`); falhou = true;
         }
         await pausa();
@@ -187,7 +187,7 @@ export async function lerCbf(cfg, log = () => {}) {
             achou = true;
             break;
           }
-        } catch (e) { if (!(futuro(ano) && /respondeu 404/.test(e.message))) erro = e; }
+        } catch (e) { if (!(ano >= atual && /respondeu 404/.test(e.message))) erro = e; }
         if (achou) break;
       }
       if (!achou) problemas.push(erro ? `CBF (tabela ${c.tabela}): ${erro.message} — mantive a publicada antes.` : `CBF: tabela ${c.tabela} sem fase por pontos com o Flamengo — mantive a publicada antes.`);

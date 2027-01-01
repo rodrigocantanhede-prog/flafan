@@ -701,7 +701,8 @@ async function main() {
         falhas.add(camp); problemas.push(`CBF (${camp}): veio sem jogos — mantive os guardados.`);
       }
     }
-    const jogosCbf = [...r.jogos, ...cacheCbf.filter((j) => falhas.has(j.campeonatoCbf))];
+    const lidosCbf = new Set(r.jogos.map((j) => j.id));
+    const jogosCbf = [...r.jogos, ...[...new Map(cacheCbf.map((j) => [j.id, j])).values()].filter((j) => falhas.has(j.campeonatoCbf) && !lidosCbf.has(j.id))]; // sem repetir o que acabou de ser lido
     if (r.jogos.length || !falhas.size) await writeFile(cacheCbfArq, JSON.stringify(jogosCbf, null, 1));
     const basicos = jogosDaTabelaBasica(await lerJson(path.join(DATA, 'tabela-basica.json'), null), jogosCbf, mesmoTime);
     automaticos = juntarCbf(automaticos.filter((j) => !/^(cbf|basica)-/.test(String(j.id))), [...jogosCbf, ...basicos]);
